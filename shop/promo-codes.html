@@ -46,10 +46,15 @@ redirect_from:
     <div class="promo-grid">
       {% for p in site.data.shop.promo_codes %}
         <article class="promo-card">
-          <div class="promo-card-head">
-            <h3>{{ p.brand }}</h3>
+          <div class="promo-card-top">
+            {% if p.logo %}
+              <div class="promo-brand-logo{% if p.logo_surface == 'dark' %} promo-brand-logo--dark{% endif %}">
+                <img src="{{ p.logo | relative_url }}" alt="{{ p.logo_alt | default: p.brand }}" loading="lazy" decoding="async">
+              </div>
+            {% endif %}
             <span class="pill pill--shop">{{ p.offer }}</span>
           </div>
+          <h3 class="promo-card-title">{{ p.brand }}</h3>
           <p>{{ p.description }}</p>
 
           {% if p.code %}

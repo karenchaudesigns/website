@@ -132,17 +132,52 @@
   gap: 0.65rem;
 }
 
-.promo-card-head {
+.promo-card-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.65rem;
   flex-wrap: wrap;
 }
 
+.promo-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  min-width: 54px;
+  max-width: 176px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.promo-brand-logo--dark {
+  background-color: #0D1017;
+  border-color: #2A3244;
+}
+
+.promo-brand-logo img {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.promo-card-top .pill {
+  white-space: nowrap;
+}
+
+.promo-card-title,
 .promo-card h3 {
   font-size: 1.15rem;
+  font-weight: 700;
   color: var(--text-primary);
+  margin-top: 0.1rem;
 }
 
 .promo-card p {
