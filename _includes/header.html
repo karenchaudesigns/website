@@ -1,0 +1,41 @@
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="{{ '/' | relative_url }}" class="brand-logo" id="nav-brand-link">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" focusable="false">
+          <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          <polygon class="brand-mark-ring" points="16,4.6 25.9,10.3 25.9,21.7 16,27.4 6.1,21.7 6.1,10.3" fill="none" stroke-width="0.9" stroke-linejoin="round" />
+          <text class="brand-mark-text" x="16" y="19.6" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="-0.4">KC</text>
+        </svg>
+      </span>
+      <span class="brand-text">Karen Chau Designs</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+      <div class="nav-links" id="nav-links">
+        <a href="{{ '/' | relative_url }}" class="nav-link{% if page.nav_section == 'home' %} is-active{% endif %}" id="nav-home"{% if page.nav_section == 'home' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{% include link-url.html url=site.links.learn %}" class="nav-link{% if page.nav_section == 'learn' %} is-active{% endif %}" id="nav-learn"{% if page.nav_section == 'learn' %} aria-current="page"{% endif %}>Learn</a>
+        <a href="{% include link-url.html url=site.links.models %}" class="nav-link nav-link--external" id="nav-make">Make <span class="nav-ext-arrow" aria-hidden="true">&#8599;</span></a>
+        <a href="{% include link-url.html url=site.links.sell %}" class="nav-link{% if page.nav_section == 'sell' %} is-active{% endif %}" id="nav-sell"{% if page.nav_section == 'sell' %} aria-current="page"{% endif %}>Sell</a>
+        <a href="{% include link-url.html url=site.links.shop %}" class="nav-link{% if page.nav_section == 'shop' %} is-active{% endif %}" id="nav-shop"{% if page.nav_section == 'shop' %} aria-current="page"{% endif %}>Shop</a>
+        <a href="{% include link-url.html url=site.links.blog %}" class="nav-link nav-link--external" id="nav-blog">Blog <span class="nav-ext-arrow" aria-hidden="true">&#8599;</span></a>
+        <a href="{% include link-url.html url=site.links.connect %}" class="nav-link{% if page.nav_section == 'connect' %} is-active{% endif %}" id="nav-connect"{% if page.nav_section == 'connect' %} aria-current="page"{% endif %}>Connect</a>
+      </div>
+
+      <div class="nav-actions">
+        {% include theme-toggle.html %}
+        <button type="button" class="nav-icon-btn nav-menu-toggle" id="nav-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links" title="Menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>

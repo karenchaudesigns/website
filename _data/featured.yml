@@ -1,0 +1,188 @@
+- type: "blog"
+  badge: "Blog Recap"
+  title: "Monthly Recap: October 2026"
+  date: "November 2, 2026"
+  description: "A snapshot of October and a look into November — unplugging, Halloween models, stream overlay plans, and a spooky showcase video."
+  image: "/assets/images/home/blog-oct-2026.jpg"
+  primary_cta:
+    label: "Read more"
+    url: "https://blog.karenchaudesigns.com/2026/11/02/monthly-recap-october-2026/"
+    external: true
+
+- type: "video"
+  badge: "New Video"
+  title: "15 Cute & Spooky Halloween 3D Prints (5-Minute Showcase)"
+  description: "A quick, casual tour showing 15 fun, spooky, and cute Halloween 3D prints you can make right now, including collabs with @spooldesigns and @jerrari3D."
+  youtube_id: "4XcHzY97t9o"
+  primary_cta:
+    label: "Watch on YouTube"
+    url: "https://youtu.be/4XcHzY97t9o"
+    external: true
+  secondary_links:
+    - label: "Halloween Collection"
+      url: "https://models.karenchaudesigns.com/tag/?tag=halloween"
+      external: true
+
+- type: "model"
+  badge: "New Model"
+  title: "Halloween Duck Duo: Boop the Ghost Duck & Lolo the Candy Pumpkin Duck"
+  description: "Collect these seasonal ducks to celebrate Halloween this fall! Print Boop the Ghost Duck and Lolo the Candy Pumpkin Duck."
+  image: "/assets/images/home/model-halloween-duck-duo.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/"
+    external: true
+  secondary_links:
+    - label: "Printables"
+      url: "https://www.printables.com/model/1850515-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki"
+    - label: "Thangs"
+      url: "https://than.gs/m/1609272?affiliateCode=kcd"
+    - label: "Cults3D"
+      url: "https://cults3d.com/:4957766"
+
+- type: "model"
+  badge: "Print Profile"
+  title: "TPU Squeaky Toy Hand"
+  description: "Added a print profile for my somewhat realistic hand model to make a TPU Squeaky Toy Hand (compatible with \"The Squeaker!\" by SpoolDesigns) or display friendship bracelets."
+  image: "/assets/images/home/model-tpu-hand.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/somewhat-realistic-hand-model-includes-kawaii-face-variation/"
+    external: true
+  secondary_links:
+    - label: "Printables"
+      url: "https://www.printables.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face"
+
+- type: "blog"
+  badge: "Blog Recap"
+  title: "Monthly Recap: September 2026"
+  date: "September 30, 2026"
+  description: "A snapshot of September and a look into October — Virtual Wine & Paint featuring my ducks, Nomad Sculpt game streams, and fall ducks."
+  image: "/assets/images/home/blog-sep-2026.jpg"
+  primary_cta:
+    label: "Read more"
+    url: "https://blog.karenchaudesigns.com/2026/09/30/monthly-recap-september-2026/"
+    external: true
+
+- type: "shop"
+  badge: "Announcement"
+  title: "Amazon Storefront"
+  description: "I'm starting to set up an Amazon storefront to share products I use -- check it out!"
+  image: "/assets/images/home/cat-useful-prints.webp"
+  primary_cta:
+    label: "Shop my Amazon storefront"
+    url: "https://a.co/d/0dq7IlHT"
+    external: true
+  secondary_links:
+    - label: "Supplies & Tools"
+      url: "/shop/supplies/"
+      external: false
+
+- type: "video"
+  badge: "Tutorial Video"
+  title: "Stop Downloading Full Twitch VODs (Do This Instead)"
+  description: "Bookmark, find, and download specific sections of your Twitch VOD using Stream Markers and the Twitch Highlight tool to save hard drive space and editing time."
+  youtube_id: "Z2gy-NFs2y8"
+  primary_cta:
+    label: "Watch on YouTube"
+    url: "https://youtu.be/Z2gy-NFs2y8"
+    external: true
+
+- type: "model"
+  badge: "New Model"
+  title: "Wish the Birthday Cake Duck"
+  description: "With frosting piped around and topped with a lit candle, Wish is an adorable cake for anyone's birthday!"
+  image: "/assets/images/home/model-wish-birthday-duck.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/wish-the-birthday-cake-duck/"
+    external: true
+  secondary_links:
+    - label: "MakerWorld"
+      url: "https://makerworld.com/en/models/3272998-wish-the-birthday-cake-duck"
+
+- type: "model"
+  badge: "New Model"
+  title: "Patch the Pumpkin Duck"
+  description: "Meet Patch the pumpkin duck! Print this teeny tiny or scale it up — cute decor for fall and a fun little gift to share with all!"
+  image: "/assets/images/home/model-patch-pumpkin-duck.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/patch-the-pumpkin-duck/"
+    external: true
+  secondary_links:
+    - label: "MakerWorld"
+      url: "https://makerworld.com/en/models/3271656-patch-the-pumpkin-duck"
+    - label: "Printables"
+      url: "https://www.printables.com/model/1834922-patch-the-pumpkin-duck"
+    - label: "Thangs"
+      url: "https://than.gs/m/1599247?affiliateCode=kcd"
+    - label: "Cults3D"
+      url: "https://cults3d.com/:4880019"
+
+- type: "video"
+  badge: "Tutorial Video"
+  title: "An Informal Beginner's Guide to Nomad Sculpt"
+  description: "Want to try digital 3D sculpting to make your own cute figurines or printable models? Watch this light edit from my livestream walkthrough."
+  youtube_id: "kv3ooFBhrg8"
+  primary_cta:
+    label: "Watch on YouTube"
+    url: "https://youtu.be/kv3ooFBhrg8"
+    external: true
+
+- type: "model"
+  badge: "New Model"
+  title: "Make Your Own Table Tents - Custom Folded Signs"
+  description: "Quick and easy signs to print with just one color swap!"
+  image: "/assets/images/home/model-table-tents.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/make-your-own-table-tents-custom-folded-signs/"
+    external: true
+  secondary_links:
+    - label: "MakerWorld"
+      url: "https://makerworld.com/en/models/3246921-make-your-own-table-tents-custom-folded-signs"
+    - label: "Printables"
+      url: "https://www.printables.com/model/1829821-make-your-own-table-tents-custom-folded-signs"
+    - label: "Thangs"
+      url: "https://than.gs/m/1596464?affiliateCode=kcd"
+
+- type: "model"
+  badge: "New Model"
+  title: "\"Borrow a Cup\" Office Breakroom Signage"
+  description: "Keep this \"Borrow a Cup\" sign near the cups to provide instructions to keep your communal kitchen area running smoothly!"
+  image: "/assets/images/home/model-borrow-a-cup.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/borrow-a-cup-office-breakroom-signage/"
+    external: true
+  secondary_links:
+    - label: "MakerWorld"
+      url: "https://makerworld.com/en/models/3242274-borrow-a-cup-office-breakroom-signage"
+    - label: "Printables"
+      url: "https://www.printables.com/model/1828845-borrow-a-cup-office-breakroom-signage"
+    - label: "Thangs"
+      url: "https://than.gs/m/1595978?affiliateCode=kcd"
+    - label: "Cults3D"
+      url: "https://cults3d.com/:4849680"
+
+- type: "model"
+  badge: "New Model"
+  title: "Jules the Cruise Ship Duck"
+  description: "Isn't Jules adorable? This cruise ship duck is a great gift for cruise lovers or to hide onboard to share!"
+  image: "/assets/images/home/model-jules-cruise-duck.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/jules-the-cruise-ship-duck/"
+    external: true
+
+- type: "blog"
+  badge: "Blog Recap"
+  title: "Monthly Recap: August 2026"
+  date: "September 7, 2026"
+  description: "A snapshot of August and a look into September — community game streams, new ducks, and educational video plans."
+  image: "/assets/images/home/blog-aug-2026.jpg"
+  primary_cta:
+    label: "Read more"
+    url: "https://blog.karenchaudesigns.com/2026/09/07/monthly-recap-august-2026/"
+    external: true

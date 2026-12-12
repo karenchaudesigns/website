@@ -1,0 +1,80 @@
+---
+layout: default
+title: "About Me"
+description: "Meet Karen Chau -- full-time creative, 3D printable model designer, Zazzle surface designer, and founder of the Print & Profit commercial membership."
+permalink: /about/
+nav_section: about
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">About Me</span>
+    </nav>
+    <span class="eyebrow">About Me</span>
+    <h1 class="hero-title">Hey, I'm Karen!</h1>
+    <p class="hero-description">
+      A full-time creative driven by a passion for making cute, playful, and functional 3D designs and print-on-demand products.
+    </p>
+  </section>
+
+  <section class="section-block about-grid" aria-labelledby="about-bio-heading">
+    <div class="prose-shell" style="margin-top: 0;">
+      <h2 id="about-bio-heading" style="margin-top: 0;">A little about me</h2>
+      <p>
+        I'm a full-time creative driven by a passion for making cute, playful, and functional 3D designs. As a creative entrepreneur, I don't just stop at designing &mdash; I also run a <a href="{% include link-url.html url=site.links.sell %}" class="inline-link">commercial membership program</a> to help other makers turn my prints into their own businesses.
+      </p>
+      <p>
+        Whether I'm sculpting a new themed duck or designing helpful organizers and tools, my goal is simple: to bring joy, whimsy, and utility to the 3D printing community.
+      </p>
+
+      <h2>3D printable model designer</h2>
+      <p>
+        In 2022, I started designing 3D models for 3D printing, and I've been loving the ability to create (almost) anything my mind can dream up, especially when it comes to useful innovative ideas that solve problems and cute designs that brighten someone's day.
+      </p>
+
+      <h2>Fun fact about me</h2>
+      <p>
+        I've always loved hobbies in the "arts &amp; crafts" category and I love stationery &mdash; drop me off at an office supply store or craft supply store, and I can stay entertained for a long time :)
+      </p>
+
+      <h2>Zazzle designer</h2>
+      <p>
+        In 2013, I started designing for print-on-demand products on <a href="{{ site.data.shop.zazzle.hero_url }}" target="_blank" rel="noopener noreferrer" class="inline-link">Zazzle</a>. I still get so excited when people all around the world order products with my designs on them!
+      </p>
+
+      <div class="hero-actions" style="margin-top: 1.5rem;">
+        <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary btn--sm">Explore 3D Catalog &rarr;</a>
+        <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="btn btn--soft btn--sm">Explore Zazzle Designs</a>
+        <a href="{% include link-url.html url=site.links.connect %}" class="btn btn--sm">Get in Touch</a>
+      </div>
+    </div>
+
+    <div>
+      <figure class="about-photo-card">
+        <img src="{{ '/assets/images/home/about-mrrf-2026.jpg' | relative_url }}" alt="Karen Chau at the Karen Chau Designs table at MRRF 2026 with 3D printed ducks and displays" />
+        <figcaption class="about-photo-caption">
+          Sharing 3D printed ducks, MakerChips, and kawaii desk organizers at MRRF 2026. Read more event recaps on <a href="{{ site.links.blog }}" class="inline-link">the blog</a>.
+        </figcaption>
+      </figure>
+
+      <details class="recommendations-accordion">
+        <summary>More about me &mdash; What people I've worked with say</summary>
+        <div class="quote-list">
+          <blockquote class="quote-item">
+            "...She is very creative, has excellent organizational skills and has a great capacity to learn new technology..."
+          </blockquote>
+          <blockquote class="quote-item">
+            "...Her leadership qualities are evident, she has an exemplary work ethic and extremely detail oriented. She has a strong track record of designing and managing the execution of high impact initiatives that have shaped the culture of our organization. She is focused, a phenomenal problem-solver, and adept at multi-tasking in a very dynamic environment..."
+          </blockquote>
+          <blockquote class="quote-item">
+            "...On multiple occasions I watched her turn complex business logic into elegant software solutions..."
+          </blockquote>
+        </div>
+        <a href="https://www.linkedin.com/in/karenkchau/" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">See full recommendations on LinkedIn &rarr;</a>
+      </details>
+    </div>
+  </section>
+</div>

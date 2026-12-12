@@ -1,0 +1,192 @@
+---
+layout: default
+title: "Learn — Tutorials, Tips & Guides"
+description: "3D printing tutorials, Bambu Studio tips, Nomad Sculpt and Autodesk Fusion guides, livestream clips, and video series by Karen Chau Designs."
+permalink: /learn/
+nav_section: learn
+extra_css: /learn/learn.css
+redirect_from:
+  - /learn.html
+---
+
+<div class="container">
+  <section class="hero-banner" id="learn-hero">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Learn</span>
+    </nav>
+    <span class="eyebrow">Learn</span>
+    <h1 class="hero-title">Tutorials, Tips, Guides &amp; Creative Insights</h1>
+    <p class="hero-description">
+      Learn Bambu Studio tricks, Nomad Sculpt and Autodesk Fusion workflows, content creation shortcuts, and behind-the-scenes 3D printing lessons.
+    </p>
+
+    <div class="learn-quick-grid">
+      {% for q in site.data.learn.quick_links %}
+        <a href="{{ q.url }}" target="_blank" rel="noopener noreferrer" class="learn-quick-card">
+          <div class="learn-quick-card-head">
+            <strong>{{ q.label }}</strong>
+            <span class="pill pill--learn">{{ q.badge }}</span>
+          </div>
+          <p>{{ q.description }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section-block" id="tutorials" aria-labelledby="tutorials-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="tutorials-heading">Video Tutorials &amp; Walkthroughs</h2>
+        <p class="section-subtitle">Click any video preview to load and play right on the page, or filter by topic.</p>
+      </div>
+    </div>
+
+    <div class="controls-row">
+      <div class="filter-bar" role="tablist" aria-label="Filter tutorials by topic">
+        <button type="button" class="filter-btn is-active" data-learn-filter="all">All ({{ site.data.learn.videos.size }})</button>
+        <button type="button" class="filter-btn" data-learn-filter="bambu-studio">Bambu Studio</button>
+        <button type="button" class="filter-btn" data-learn-filter="3d-modeling">3D Modeling</button>
+        <button type="button" class="filter-btn" data-learn-filter="streaming">Streaming &amp; Workflow</button>
+        <button type="button" class="filter-btn" data-learn-filter="design-tools">Design Tools</button>
+        <button type="button" class="filter-btn" data-learn-filter="talks">Talks &amp; Features</button>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="learn-search" class="search-input" placeholder="Search tutorials..." aria-label="Search tutorials" />
+      </div>
+    </div>
+
+    <div class="learn-video-grid" id="learn-video-grid">
+      {% for video in site.data.learn.videos %}
+        {% include youtube-card.html video=video %}
+      {% endfor %}
+    </div>
+
+    <p id="learn-empty" class="empty-state" hidden>No tutorials match your selected category or search query.</p>
+  </section>
+
+  <section class="section-block" id="series" aria-labelledby="series-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="series-heading">Featured Video Series</h2>
+        <p class="section-subtitle">Short-form showcases and behind-the-scenes journeys paired directly with each 3D model.</p>
+      </div>
+    </div>
+
+    <div class="series-stack">
+      {% for s in site.data.learn.series %}
+        <article class="series-card">
+          <div class="series-layout">
+            <div class="yt-frame-wrap">
+              <button
+                type="button"
+                class="yt-facade"
+                data-yt-embed="{{ s.youtube_id }}"
+                data-yt-title="{{ s.title | escape }}"
+                aria-label="Play series video: {{ s.title | escape }}"
+              >
+                <img
+                  src="https://i.ytimg.com/vi/{{ s.youtube_id }}/hqdefault.jpg"
+                  alt="{{ s.title | escape }}"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                  class="yt-facade-thumb"
+                />
+                <span class="yt-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <polygon points="8,5 19,12 8,19" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <div class="series-info">
+              <span class="pill pill--learn">Video Series</span>
+              <h3>{{ s.title }}</h3>
+              <p>{{ s.description }}</p>
+              <a href="{{ s.playlist_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">{{ s.playlist_label }} &rarr;</a>
+
+              <div class="episodes-grid">
+                {% for ep in s.episodes %}
+                  <div class="episode-tile">
+                    <img src="{{ ep.thumb | relative_url }}" alt="{{ ep.label | escape }}" class="episode-thumb" loading="lazy" decoding="async" />
+                    <div class="episode-body">
+                      <div class="episode-title">{{ ep.label }}</div>
+                      <div class="episode-links">
+                        <a href="{{ ep.watch_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">Watch</a>
+                        <a href="{{ ep.model_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--sm">{{ ep.model_label }}</a>
+                      </div>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section-block" aria-label="Related resources">
+    <div class="ecosystem-grid">
+      <div class="ecosystem-card">
+        <div><span class="pill pill--blog">Written Guides</span></div>
+        <h3>Read Tutorials &amp; Monthly Recaps on the Blog</h3>
+        <p>Prefer written breakdowns, print setting tables, and monthly project roundups? Dive into the studio blog.</p>
+        <div class="card-actions">
+          <a href="{% include link-url.html url=site.links.blog %}" class="btn btn--primary btn--sm">Visit Blog &rarr;</a>
+        </div>
+      </div>
+
+      <div class="ecosystem-card">
+        <div><span class="pill pill--make">Try the Models</span></div>
+        <h3>Download &amp; Print What You Learned</h3>
+        <p>Browse 177+ original 3D models mentioned in tutorials across MakerWorld, Printables, Thangs, and Cults3D.</p>
+        <div class="card-actions">
+          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary btn--sm">Browse 3D Catalog &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  (function() {
+    var btns = document.querySelectorAll('[data-learn-filter]');
+    var cards = document.querySelectorAll('#learn-video-grid .yt-card');
+    var search = document.getElementById('learn-search');
+    var empty = document.getElementById('learn-empty');
+    var activeCat = 'all';
+
+    function filterTutorials() {
+      var q = search ? (search.value || '').trim().toLowerCase() : '';
+      var visible = 0;
+      cards.forEach(function(card) {
+        var cat = card.getAttribute('data-category');
+        var text = card.getAttribute('data-search') || '';
+        var matchCat = (activeCat === 'all' || cat === activeCat);
+        var matchQuery = (!q || text.indexOf(q) !== -1);
+        var show = matchCat && matchQuery;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      if (empty) empty.hidden = visible > 0;
+    }
+
+    btns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        activeCat = btn.getAttribute('data-learn-filter');
+        btns.forEach(function(b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        filterTutorials();
+      });
+    });
+
+    if (search) {
+      search.addEventListener('input', filterTutorials);
+    }
+  })();
+</script>

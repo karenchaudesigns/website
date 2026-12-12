@@ -1,0 +1,93 @@
+---
+layout: default
+title: "Shop 3D Printed Products"
+description: "Order physical 3D prints of Karen Chau Designs models from Thangs print-on-demand or authorized Etsy sellers and in-store retailers."
+permalink: /shop/3d-printed-products/
+nav_section: shop
+shop_tab: 3d-prints
+extra_css: /shop/shop.css
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="{% include link-url.html url=site.links.shop %}">Shop</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">3D Printed Products</span>
+    </nav>
+    <span class="eyebrow">Physical 3D Prints</span>
+    <h1 class="hero-title">Shop 3D Printed Products</h1>
+    <p class="hero-description">
+      Don't have a 3D printer? Order physical prints directly through my Thangs print-on-demand storefront or support authorized sellers who hold an active Print &amp; Profit commercial license.
+    </p>
+
+    {% include shop-subnav.html %}
+  </section>
+
+  <section class="section-block" aria-labelledby="thangs-print-heading">
+    <div class="shop-panel">
+      <div class="filament-highlight">
+        <div>
+          <span class="pill pill--make">Print-on-Demand</span>
+          <h2 class="section-title" id="thangs-print-heading" style="margin-top: 0.5rem;">{{ site.data.shop.prints_3d.thangs_store.title }}</h2>
+          <p>{{ site.data.shop.prints_3d.thangs_store.description }}</p>
+          <p style="margin-top: 0.45rem; font-weight: 600;">{{ site.data.shop.prints_3d.thangs_store.note }}</p>
+          <div class="hero-actions">
+            <a href="{{ site.data.shop.prints_3d.thangs_store.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">{{ site.data.shop.prints_3d.thangs_store.cta_label }} &rarr;</a>
+          </div>
+        </div>
+        <div class="filament-thumb-card">
+          <img src="{{ '/assets/images/shop/3d-prints-showcase.webp' | relative_url }}" alt="3D printed designs by Karen Chau Designs" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="authorized-sellers-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="authorized-sellers-heading">Authorized Online Sellers &amp; In-Store Retailers</h2>
+        <p class="section-subtitle">Makers and small businesses authorized to print and sell Karen Chau Designs models.</p>
+      </div>
+      <a href="{% include link-url.html url=site.links.sell %}" class="btn btn--soft btn--sm">Become an Authorized Seller &rarr;</a>
+    </div>
+
+    <div class="shop-list-grid">
+      <article class="shop-panel">
+        <div><span class="pill pill--sell">On Etsy</span></div>
+        <h3>Authorized Etsy Shops</h3>
+        <ul class="link-list">
+          {% for s in site.data.shop.prints_3d.etsy_sellers %}
+            <li>
+              <a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+                <span>{{ s.name }}</span>
+                <span class="link-list-arrow">Shop on Etsy &rarr;</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="shop-panel">
+        <div><span class="pill pill--learn">In-Store Only</span></div>
+        <h3>Authorized Local Retailers</h3>
+        <ul class="link-list">
+          {% for r in site.data.shop.prints_3d.in_store_retailers %}
+            <li>
+              <a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+                <span>{{ r.name }}</span>
+                <span class="link-list-arrow">{{ r.note }} &rarr;</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </article>
+    </div>
+
+    <div class="callout-box" style="margin-top: 1.5rem;">
+      <strong>Looking for a specific print?</strong> If you're interested in purchasing a print of my designs and don't see it available on Thangs or from my authorized sellers, <a href="{% include link-url.html url=site.links.connect %}" class="inline-link">let me know</a>!
+    </div>
+  </section>
+</div>

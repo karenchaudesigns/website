@@ -1,0 +1,73 @@
+community:
+  - name: "Discord"
+    url: "https://discord.gg/pZBnvghgUk"
+    desc: "Chat with makers, get supporter channels & model updates"
+  - name: "Ko-fi"
+    url: "https://ko-fi.com/kcd"
+    desc: "Tips, memberships ($9.99/mo Print & Profit), and support"
+  - name: "Patreon"
+    url: "https://www.patreon.com/karenchaudesigns"
+    desc: "Print & Profit commercial membership and behind-the-scenes perks"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Karen-Chau-Designs-110309578442855"
+    desc: "Updates, new releases, and community highlights"
+
+socials:
+  - name: "YouTube"
+    url: "https://www.youtube.com/@karenchaudesigns"
+    handle: "@karenchaudesigns"
+  - name: "Twitch"
+    url: "https://www.twitch.tv/karenchaudesigns"
+    handle: "karenchaudesigns"
+  - name: "Instagram"
+    url: "https://www.instagram.com/karenchaudesigns"
+    handle: "@karenchaudesigns"
+  - name: "TikTok"
+    url: "https://www.tiktok.com/@karenchaudesigns"
+    handle: "@karenchaudesigns"
+  - name: "Bluesky"
+    url: "https://bsky.app/profile/karenchaudesigns.com"
+    handle: "@karenchaudesigns.com"
+  - name: "Threads"
+    url: "https://www.threads.net/@karenchaudesigns"
+    handle: "@karenchaudesigns"
+  - name: "X"
+    url: "https://x.com/karenchau_x"
+    handle: "@karenchau_x"
+
+platforms_3d:
+  - name: "MakerWorld"
+    url: "https://makerworld.com/en/@KCD3D"
+    handle: "@KCD3D"
+  - name: "Printables"
+    url: "https://www.printables.com/@karenchaudesigns"
+    handle: "@karenchaudesigns"
+  - name: "Thangs"
+    url: "https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd"
+    handle: "karenchaudesigns"
+  - name: "Cults3D"
+    url: "https://cults3d.com/en/users/karenchaudesigns/3d-models"
+    handle: "karenchaudesigns"
+  - name: "Thingiverse"
+    url: "https://www.thingiverse.com/karenchaudesigns"
+    handle: "karenchaudesigns"
+
+support_links:
+  join_tiers:
+    label: "Join Tiers (Ko-fi)"
+    url: "https://ko-fi.com/kcd/tiers"
+  tip_support:
+    label: "Tip & Support"
+    url: "https://ko-fi.com/summary/062fbe59-2c3f-4ff3-a92b-ecfc25bf36e0"
+  youtube_supporter:
+    label: "YouTube Tutorial Supporter"
+    url: "https://ko-fi.com/summary/56799a23-f025-42ce-ac9c-2ea3ef71686f"
+  linktree:
+    label: "Linktree"
+    url: "https://linktr.ee/karenchaudesigns"
+  youtube_shorts:
+    label: "YouTube Shorts"
+    url: "https://www.youtube.com/@karenchaudesigns/shorts"
+  printables_store:
+    label: "Shop Premium 3D Models on Printables"
+    url: "https://www.printables.com/@karenchaudesigns/store"

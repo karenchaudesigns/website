@@ -1,0 +1,151 @@
+---
+layout: default
+title: "Sell — Print & Profit Commercial License"
+description: "Become an authorized seller of physical 3D prints of Karen Chau Designs models with a monthly Print & Profit commercial membership."
+permalink: /sell/
+nav_section: sell
+extra_css: /sell/sell.css
+redirect_from:
+  - /sell.html
+  - /3d/membership/
+  - /3d/membership.html
+---
+
+<div class="container">
+  <section class="hero-banner" id="sell-hero">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Sell</span>
+    </nav>
+    <div class="hero-split">
+      <div>
+        <span class="eyebrow">Print &amp; Profit</span>
+        <h1 class="hero-title">Want to sell physical prints of my 3D designs?</h1>
+        <p class="hero-description">
+          3D print fun &amp; functional original models by Karen Chau Designs for commercial use! Follow four simple steps to test print, join a membership platform, and start selling.
+        </p>
+        <div class="hero-actions">
+          <a href="#membership" class="btn btn--primary">Become an Authorized Seller &rarr;</a>
+          <a href="{% include link-url.html url=site.links.sell_license %}" class="btn">Read License Terms</a>
+          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--soft">Browse 3D Catalog</a>
+        </div>
+      </div>
+
+      <div class="sell-hero-media">
+        <div class="sell-hero-photo">
+          <img src="{{ '/assets/images/sell/sell-showcase.webp' | relative_url }}" alt="Fan Favorite 3D printed models eligible for Print & Profit commercial use" width="800" height="800" />
+        </div>
+        <div class="sell-hero-photo">
+          <img src="{{ '/assets/images/sell/makerchips-showcase.jpg' | relative_url }}" alt="3D printed MakerChips with colorful duck inlays ready for display" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block" id="steps" aria-labelledby="steps-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="steps-heading">Here's How You Can Print &amp; Profit</h2>
+        <p class="section-subtitle">Go from discovering models to listing authorized prints in your online or local shop.</p>
+      </div>
+    </div>
+
+    <div class="steps-grid">
+      {% for step in site.data.sell.steps %}
+        <article class="step-card">
+          <div class="step-head">
+            <span class="step-number">Step {{ step.number }}</span>
+            <h3>{{ step.title }}</h3>
+          </div>
+          <p class="step-summary">{{ step.summary }}</p>
+          {% if step.considerations %}
+            <span class="step-considerations-label">Consider:</span>
+            <ul class="step-considerations">
+              {% for c in step.considerations %}
+                <li>{{ c }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+          {% if step.next_prompt %}
+            <p class="step-next">{{ step.next_prompt }}</p>
+          {% endif %}
+          {% if step.cta or step.secondary_cta %}
+            <div class="step-actions">
+              {% if step.cta %}
+                <a href="{% include link-url.html url=step.cta.url %}" class="btn btn--primary btn--sm"{% if step.cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.cta.label }} &rarr;</a>
+              {% endif %}
+              {% if step.secondary_cta %}
+                <a href="{% include link-url.html url=step.secondary_cta.url %}" class="btn btn--soft btn--sm"{% if step.secondary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.secondary_cta.label }}</a>
+              {% endif %}
+            </div>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section-block" id="perks" aria-labelledby="perks-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="perks-heading">Who Print &amp; Profit Is For &amp; Member Perks</h2>
+        <p class="section-subtitle">Built for 3D printing shop owners, local market sellers, and filament brands.</p>
+      </div>
+    </div>
+
+    <div class="audiences-grid">
+      {% for a in site.data.sell.audiences %}
+        <article class="ecosystem-card">
+          <div><span class="pill pill--sell">Commercial Use</span></div>
+          <h3>{{ a.title }}</h3>
+          <p>{{ a.description }}</p>
+        </article>
+      {% endfor %}
+    </div>
+
+    <div class="perks-box">
+      <h3>Other Print &amp; Profit Member Perks</h3>
+      <ul class="perks-list">
+        {% for perk in site.data.sell.perks %}
+          <li>{{ perk }}</li>
+        {% endfor %}
+      </ul>
+      <p class="perks-footnote">
+        {{ site.data.sell.perk_footnote }}
+        View current authorized sellers on the <a href="{% include link-url.html url=site.links.shop_3d_prints %}" class="inline-link">3D Printed Products</a> page.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-block" id="membership" aria-labelledby="membership-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="membership-heading">Choose Your Membership Platform</h2>
+        <p class="section-subtitle">Pick the platform that fits your workflow best. Active membership grants commercial print rights across my catalog.</p>
+      </div>
+      <a href="{% include link-url.html url=site.links.sell_license %}" class="btn btn--soft btn--sm">See Print &amp; Profit License Terms &rarr;</a>
+    </div>
+
+    <div class="platforms-grid">
+      {% for p in site.data.sell.platforms %}
+        <article class="platform-card{% if p.badge %} platform-card--featured{% endif %}">
+          <div class="platform-card-top">
+            <h3>{{ p.name }}</h3>
+            {% if p.badge %}
+              <span class="pill pill--shop">{{ p.badge }}</span>
+            {% else %}
+              <span class="pill pill--sell">Monthly</span>
+            {% endif %}
+          </div>
+          <div class="platform-price">{{ p.price }}</div>
+          <p class="platform-note">{{ p.note }}</p>
+          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Join on {{ p.name }} &rarr;</a>
+        </article>
+      {% endfor %}
+    </div>
+
+    <div class="callout-box" style="margin-top: 1.5rem;">
+      <strong>After joining:</strong> Email <a href="mailto:karen@karenchaudesigns.com" class="inline-link">karen@karenchaudesigns.com</a> or message me via the <a href="{% include link-url.html url=site.links.connect %}" class="inline-link">Connect page</a> with your shop name and platform handle so I can set up your Discord role and add you to the authorized seller list!
+    </div>
+  </section>
+</div>

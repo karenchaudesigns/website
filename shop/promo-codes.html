@@ -1,0 +1,74 @@
+---
+layout: default
+title: "Promo Codes & Referral Links"
+description: "Save on 3D printing filament, upgrades, iPad design apps, music licensing, and Ray-Ban Meta glasses with Karen Chau Designs promo codes and referral links."
+permalink: /shop/promo-codes/
+nav_section: shop
+shop_tab: promo-codes
+extra_css: /shop/shop.css
+redirect_from:
+  - /promo-codes-and-referral-links/
+  - /promo-codes-and-referral-links.html
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="{% include link-url.html url=site.links.shop %}">Shop</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Promo Codes &amp; Referrals</span>
+    </nav>
+    <span class="eyebrow">Save &amp; Support</span>
+    <h1 class="hero-title">Promo Codes &amp; Referral Links</h1>
+    <p class="hero-description">
+      Save money on filament, hardware upgrades, creative software, and more while supporting my projects at no extra cost to you!
+    </p>
+
+    {% include shop-subnav.html %}
+  </section>
+
+  <section class="section-block" aria-label="Affiliate disclosure">
+    <div class="callout-box">
+      As an Amazon Associate I earn from qualifying purchases. Using any of the referral links or promo codes below helps support Karen Chau Designs at no extra cost to you.
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="promo-grid-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="promo-grid-heading">Active Discounts &amp; Referral Offers</h2>
+        <p class="section-subtitle">Click any promo code to copy it straight to your clipboard.</p>
+      </div>
+    </div>
+
+    <div class="promo-grid">
+      {% for p in site.data.shop.promo_codes %}
+        <article class="promo-card">
+          <div class="promo-card-head">
+            <h3>{{ p.brand }}</h3>
+            <span class="pill pill--shop">{{ p.offer }}</span>
+          </div>
+          <p>{{ p.description }}</p>
+
+          {% if p.code %}
+            <div class="promo-code-row">
+              <span class="promo-code-value">{{ p.code }}</span>
+              <button type="button" class="btn btn--soft btn--sm" data-copy-text="{{ p.code }}">Copy Code</button>
+            </div>
+          {% endif %}
+
+          <div class="promo-actions">
+            <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">{{ p.cta_label }} &rarr;</a>
+            {% if p.extra_links %}
+              {% for el in p.extra_links %}
+                <a href="{{ el.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">{{ el.label }}</a>
+              {% endfor %}
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+</div>

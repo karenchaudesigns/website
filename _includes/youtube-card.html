@@ -1,0 +1,70 @@
+{% assign v = include.video %}
+<article class="yt-card" data-category="{{ v.category }}" data-search="{{ v.title | downcase | escape }} {{ v.description | downcase | escape }} {{ v.category_label | downcase | escape }}">
+  <div class="yt-frame-wrap">
+    <button
+      type="button"
+      class="yt-facade"
+      data-yt-embed="{{ v.id }}"
+      data-yt-title="{{ v.title | escape }}"
+      aria-label="Play YouTube video: {{ v.title | escape }}"
+    >
+      <img
+        src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg"
+        alt="{{ v.title | escape }}"
+        width="480"
+        height="360"
+        loading="lazy"
+        decoding="async"
+        class="yt-facade-thumb"
+      />
+      <span class="yt-play-btn" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <polygon points="8,5 19,12 8,19" fill="currentColor" />
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <div class="yt-card-body">
+    <div class="yt-card-meta">
+      <span class="pill pill--learn">{{ v.category_label }}</span>
+    </div>
+    <h3 class="yt-card-title">{{ v.title }}</h3>
+    <p class="yt-card-desc">{{ v.description }}</p>
+
+    {% if v.bullets and v.bullets.size > 0 %}
+      <ul class="yt-bullets">
+        {% for item in v.bullets %}
+          <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if v.chapters and v.chapters.size > 0 %}
+      <details class="yt-chapters">
+        <summary>Chapters ({{ v.chapters.size }})</summary>
+        <ol class="yt-chapter-list">
+          {% for ch in v.chapters %}
+            <li>
+              <span class="yt-chapter-time">{{ ch.time }}</span>
+              {% if ch.url %}
+                <a href="{{ ch.url }}" target="_blank" rel="noopener noreferrer">{{ ch.title }}</a>
+              {% else %}
+                <span>{{ ch.title }}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ol>
+      </details>
+    {% endif %}
+
+    <div class="yt-card-actions">
+      <a href="{{ v.watch_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Watch on YouTube &rarr;</a>
+      {% if v.related_links %}
+        {% for link in v.related_links %}
+          <a href="{{ link.url }}"{% if link.external %} target="_blank" rel="noopener noreferrer"{% endif %} class="btn btn--soft btn--sm">{{ link.label }}</a>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </div>
+</article>
