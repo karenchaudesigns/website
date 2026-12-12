@@ -72,15 +72,14 @@ Then open `http://127.0.0.1:4000`.
 
 ## GitHub Pages & Custom Domain Cutover (`www.karenchaudesigns.com`)
 
+`url` and `baseurl` are intentionally omitted from `_config.yml` so GitHub Pages (`jekyll-github-metadata`) automatically serves the site cleanly both at `https://karenchaudesigns.github.io/website/` (when no custom domain/`CNAME` is set) and at `https://www.karenchaudesigns.com` (once the custom domain is configured).
+
 1. Merge the pull request into `main`.
-2. In GitHub repo **Settings → Pages**:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main` / `/ (root)`
-   - **Custom domain:** `www.karenchaudesigns.com` (auto-populated from `CNAME`)
-3. Wait for DNS/certificate verification, then enable **Enforce HTTPS**.
-4. In your DNS provider (when ready to switch away from Google Sites):
-   - Point the `www` CNAME record to `karenchaudesigns.github.io`.
-   - Ensure the apex (`@`) forwards or resolves consistently with your DNS setup.
+2. Preview at `https://karenchaudesigns.github.io/website/` while testing before DNS cutover.
+3. When ready to switch `www.karenchaudesigns.com` away from Google Sites:
+   - In GitHub repo **Settings → Pages**, enter `www.karenchaudesigns.com` under **Custom domain** and click **Save** (this adds `CNAME` back to `main`).
+   - In your DNS provider, point the `www` CNAME record to `karenchaudesigns.github.io` and ensure the apex (`@`) forwards or resolves consistently with your DNS setup.
+   - Wait for DNS/certificate verification, then enable **Enforce HTTPS**.
 
 ---
 

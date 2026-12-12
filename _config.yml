@@ -3,8 +3,9 @@ tagline: "Cute, playful, and FUNctional 3D prints, tutorials, and creative produ
 description: "Discover 3D printable models, tutorials, commercial licensing, Zazzle gifts, and creative resources by Karen Chau Designs."
 author: "Karen Chau Designs"
 email: "karen@karenchaudesigns.com"
-url: "https://www.karenchaudesigns.com"
-baseurl: ""
+# url and baseurl are intentionally omitted so GitHub Pages' jekyll-github-metadata
+# automatically sets baseurl: /website on karenchaudesigns.github.io/website/
+# and switches to url: https://www.karenchaudesigns.com, baseurl: "" once the custom domain is added.
 google_analytics: "G-8TLLF9DCXE"
 
 markdown: kramdown
