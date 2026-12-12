@@ -47,13 +47,16 @@ redirect_from:
 
     <div class="social-strip" aria-label="Community, socials, and 3D platforms">
       <span class="social-strip-label">Community &amp; Platforms:</span>
-      <a href="https://discord.gg/pZBnvghgUk" target="_blank" rel="noopener noreferrer" class="chip-link">Discord</a>
-      <a href="https://www.youtube.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">YouTube</a>
-      <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Twitch</a>
-      <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener noreferrer" class="chip-link">MakerWorld</a>
-      <a href="https://www.printables.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Printables</a>
-      <a href="https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd" target="_blank" rel="noopener noreferrer" class="chip-link">Thangs</a>
-      <a href="https://ko-fi.com/kcd" target="_blank" rel="noopener noreferrer" class="chip-link">Ko-fi</a>
+      <a href="https://discord.gg/pZBnvghgUk" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="discord" size="sm" %}<span>Discord</span></a>
+      <a href="https://www.youtube.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="youtube" size="sm" %}<span>YouTube</span></a>
+      <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="twitch" size="sm" %}<span>Twitch</span></a>
+      <a href="https://www.instagram.com/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="instagram" size="sm" %}<span>Instagram</span></a>
+      <a href="https://www.tiktok.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="tiktok" size="sm" %}<span>TikTok</span></a>
+      <a href="https://bsky.app/profile/karenchaudesigns.com" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="bluesky" size="sm" %}<span>Bluesky</span></a>
+      <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="makerworld" size="sm" %}<span>MakerWorld</span></a>
+      <a href="https://www.printables.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="printables" size="sm" %}<span>Printables</span></a>
+      <a href="https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="thangs" size="sm" %}<span>Thangs</span></a>
+      <a href="https://ko-fi.com/kcd" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="kofi" size="sm" %}<span>Ko-fi</span></a>
     </div>
   </section>
 
@@ -74,7 +77,7 @@ redirect_from:
         <p>Discover video tutorials, Bambu Studio tips, Nomad Sculpt and Fusion walkthroughs, livestream clips, and creative workflow insights.</p>
         <div class="pillar-links">
           <a href="{% include link-url.html url=site.links.learn %}#tutorials" class="chip-link">Video Tutorials</a>
-          <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Twitch Design Streams</a>
+          <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="twitch" size="sm" %}<span>Twitch Design Streams</span></a>
           <a href="{% include link-url.html url=site.links.blog %}" class="chip-link">Read the Blog</a>
         </div>
         <div class="pillar-card-foot">
@@ -182,7 +185,7 @@ redirect_from:
               </button>
             </div>
           {% elsif item.image %}
-            <a href="{% include link-url.html url=item.primary_cta.url %}" class="card-media"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+            <a href="{% include link-url.html url=item.primary_cta.url %}" class="card-media{% if item.media_fit == 'contain' %} card-media--contain{% endif %}"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
               <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy" decoding="async" />
             </a>
           {% endif %}

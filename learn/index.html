@@ -26,7 +26,7 @@ redirect_from:
       {% for q in site.data.learn.quick_links %}
         <a href="{{ q.url }}" target="_blank" rel="noopener noreferrer" class="learn-quick-card">
           <div class="learn-quick-card-head">
-            <strong>{{ q.label }}</strong>
+            <span class="learn-quick-title">{% if q.icon %}{% include brand-icon.html name=q.icon size="md" %}{% endif %}<strong>{{ q.label }}</strong></span>
             <span class="pill pill--learn">{{ q.badge }}</span>
           </div>
           <p>{{ q.description }}</p>

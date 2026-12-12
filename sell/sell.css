@@ -148,7 +148,7 @@
 
 .platforms-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1rem;
 }
 
@@ -178,7 +178,19 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.6rem;
+}
+
+.platform-title-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.platform-card-top .pill {
+  white-space: nowrap;
 }
 
 .platform-card h3 {

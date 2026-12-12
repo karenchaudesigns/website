@@ -68,7 +68,8 @@
   badge: "Announcement"
   title: "Amazon Storefront"
   description: "I'm starting to set up an Amazon storefront to share products I use -- check it out!"
-  image: "/assets/images/home/cat-useful-prints.webp"
+  image: "/assets/images/shop/amazon-storefront.webp"
+  media_fit: "contain"
   primary_cta:
     label: "Shop my Amazon storefront"
     url: "https://a.co/d/0dq7IlHT"

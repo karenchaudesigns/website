@@ -222,6 +222,44 @@
   object-fit: cover;
 }
 
+.filament-thumb-card--square img {
+  aspect-ratio: 1 / 1;
+}
+
+.filament-brand-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-subtle);
+}
+
+.filament-brand-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.shop-card-media {
+  aspect-ratio: 1 / 1;
+  background-color: var(--bg-subtle);
+}
+
+.shop-card-media--contain {
+  background-color: #FFFFFF;
+}
+
+.shop-card-media--contain img {
+  object-fit: contain;
+  padding: 0.65rem;
+}
+
+.link-list-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 .filament-thumb-caption {
   padding: 0.65rem 0.9rem;
   font-size: 0.84rem;

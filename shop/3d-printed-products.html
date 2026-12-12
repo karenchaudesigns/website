@@ -35,11 +35,11 @@ extra_css: /shop/shop.css
           <p>{{ site.data.shop.prints_3d.thangs_store.description }}</p>
           <p style="margin-top: 0.45rem; font-weight: 600;">{{ site.data.shop.prints_3d.thangs_store.note }}</p>
           <div class="hero-actions">
-            <a href="{{ site.data.shop.prints_3d.thangs_store.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">{{ site.data.shop.prints_3d.thangs_store.cta_label }} &rarr;</a>
+            <a href="{{ site.data.shop.prints_3d.thangs_store.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">{% include brand-icon.html name="thangs" size="sm" %} {{ site.data.shop.prints_3d.thangs_store.cta_label }} &rarr;</a>
           </div>
         </div>
-        <div class="filament-thumb-card">
-          <img src="{{ '/assets/images/shop/3d-prints-showcase.webp' | relative_url }}" alt="3D printed designs by Karen Chau Designs" loading="lazy" />
+        <div class="filament-thumb-card filament-thumb-card--square">
+          <img src="{{ '/assets/images/shop/3d-prints-shop.webp' | relative_url }}" alt="3D printed kawaii cassette models by Karen Chau Designs" loading="lazy" />
         </div>
       </div>
     </div>
@@ -62,7 +62,7 @@ extra_css: /shop/shop.css
           {% for s in site.data.shop.prints_3d.etsy_sellers %}
             <li>
               <a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
-                <span>{{ s.name }}</span>
+                <span class="link-list-brand">{% include brand-icon.html name="etsy" size="sm" %}<span>{{ s.name }}</span></span>
                 <span class="link-list-arrow">Shop on Etsy &rarr;</span>
               </a>
             </li>

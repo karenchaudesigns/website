@@ -1,10 +1,12 @@
 quick_links:
   - label: "Tune in on Twitch"
+    icon: "twitch"
     description: "Watch and participate in my process of designing new models for 3D printing using Nomad Sculpt, Autodesk Fusion, Bambu Studio, and other tools."
     url: "https://www.twitch.tv/karenchaudesigns"
     external: true
     badge: "Live"
   - label: "Join the Discord"
+    icon: "discord"
     description: "Connect with fellow makers, ask questions, and share your prints."
     url: "https://discord.gg/pZBnvghgUk"
     external: true
@@ -15,11 +17,13 @@ quick_links:
     external: true
     badge: "Blog"
   - label: "Watch Demos on YouTube"
+    icon: "youtube"
     description: "Quick 3D print tours, reveals, and studio demonstrations."
     url: "https://youtube.com/playlist?list=PLukROb5Ks070g-BmmDEtzr8hyNV848IvE"
     external: true
     badge: "Playlist"
   - label: "Watch Tutorials on YouTube"
+    icon: "youtube"
     description: "Step-by-step walkthroughs for Bambu Studio, Nomad Sculpt, Fusion, and creator workflows."
     url: "https://youtube.com/playlist?list=PLukROb5Ks070jUzhill_jv98yZYNpRrDq&si=5qsfQ0l94zEVkSSf"
     external: true
