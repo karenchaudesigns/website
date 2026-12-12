@@ -1,0 +1,1 @@
+{%- assign raw_url = include.url | default: '/' -%}{%- assign first_char = raw_url | slice: 0, 1 -%}{%- if raw_url contains '://' or first_char == '#' or raw_url contains 'mailto:' -%}{{ raw_url }}{%- else -%}{{ raw_url | relative_url }}{%- endif -%}

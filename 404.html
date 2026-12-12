@@ -1,0 +1,51 @@
+---
+layout: default
+title: "Page Not Found"
+description: "The page you are looking for could not be found on Karen Chau Designs."
+permalink: /404.html
+---
+
+<div class="container">
+  <section class="not-found-wrap">
+    <div id="redirect-notice" hidden>
+      <span class="pill pill--make">Redirecting</span>
+      <h1>Heading to the new home&hellip;</h1>
+      <p>This link has moved to one of our dedicated Karen Chau Designs subdomains.</p>
+    </div>
+
+    <div id="not-found-content">
+      <span class="pill">404</span>
+      <h1>Oops &mdash; this page waddled away!</h1>
+      <p>
+        The page you're looking for may have moved during the migration from Google Sites to our new home. Explore our main creative hubs below:
+      </p>
+      <div class="not-found-actions">
+        <a href="{{ '/' | relative_url }}" class="btn btn--primary">Back to Home</a>
+        <a href="{% include link-url.html url=site.links.models %}" class="btn">3D Model Catalog</a>
+        <a href="{% include link-url.html url=site.links.blog %}" class="btn">Visit Blog</a>
+        <a href="{% include link-url.html url=site.links.learn %}" class="btn btn--soft">Learn</a>
+        <a href="{% include link-url.html url=site.links.sell %}" class="btn btn--soft">Sell</a>
+        <a href="{% include link-url.html url=site.links.shop %}" class="btn btn--soft">Shop</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  (function() {
+    var path = window.location.pathname || '';
+    var target = null;
+    if (/^\/3d(\/|$)/i.test(path)) {
+      target = {{ site.links.models | jsonify }};
+    } else if (/^\/blog(\/|$)/i.test(path)) {
+      target = {{ site.links.blog | jsonify }};
+    }
+    if (target) {
+      var notice = document.getElementById('redirect-notice');
+      var content = document.getElementById('not-found-content');
+      if (notice) notice.hidden = false;
+      if (content) content.hidden = true;
+      window.location.replace(target);
+    }
+  })();
+</script>

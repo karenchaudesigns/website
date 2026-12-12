@@ -1,0 +1,93 @@
+---
+layout: default
+title: "Connect"
+description: "Connect with Karen Chau Designs across Discord, YouTube, Twitch, social media, 3D model platforms, email, or the contact form."
+permalink: /connect/
+nav_section: connect
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Connect</span>
+    </nav>
+    <span class="eyebrow">Connect</span>
+    <h1 class="hero-title">Community, Socials &amp; Contact</h1>
+    <p class="hero-description">
+      Say hello in Discord, catch a live modeling stream on Twitch, follow along on 3D printing platforms, email <a href="mailto:karen@karenchaudesigns.com" class="inline-link">karen@karenchaudesigns.com</a>, or send a message below.
+    </p>
+    <div class="hero-actions">
+      <a href="mailto:karen@karenchaudesigns.com" class="btn btn--primary">Email Karen</a>
+      <button type="button" class="btn btn--soft" data-copy-text="karen@karenchaudesigns.com">Copy Email</button>
+      <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="btn">Tip &amp; Support on Ko-fi</a>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="connect-links-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="connect-links-heading">Where to Find Me</h2>
+        <p class="section-subtitle">Join the community, follow creative updates, or download models across your favorite platforms.</p>
+      </div>
+    </div>
+
+    <div class="connect-grid">
+      <div class="connect-panel">
+        <h2>Community &amp; Support</h2>
+        <div class="connect-list">
+          {% for item in site.data.site_links.community %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="connect-row">
+              <strong>{{ item.name }}</strong>
+              <span>Open &rarr;</span>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="connect-panel">
+        <h2>Connect on Socials</h2>
+        <div class="connect-list">
+          {% for item in site.data.site_links.socials %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="connect-row">
+              <strong>{{ item.name }}</strong>
+              <span>{{ item.handle }}</span>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="connect-panel">
+        <h2>Follow on 3D Model Platforms</h2>
+        <div class="connect-list">
+          {% for item in site.data.site_links.platforms_3d %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="connect-row">
+              <strong>{{ item.name }}</strong>
+              <span>{{ item.handle }}</span>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block" id="contact-form" aria-labelledby="contact-form-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="contact-form-heading">Send a Message</h2>
+        <p class="section-subtitle">Questions about Print &amp; Profit, model requests, collaborations, or custom orders? Fill out the form below.</p>
+      </div>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfS03yuHOH2b4I1b00dJ-gANHpcHMo9zM7Xo1Ujzdl6tBgBlA/viewform" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">Open form in new tab &rarr;</a>
+    </div>
+
+    <div class="form-frame-card">
+      <iframe
+        class="form-iframe"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSfS03yuHOH2b4I1b00dJ-gANHpcHMo9zM7Xo1Ujzdl6tBgBlA/viewform?embedded=true"
+        title="Contact Karen Chau Designs form"
+        loading="lazy"
+      >Loading&hellip;</iframe>
+    </div>
+  </section>
+</div>

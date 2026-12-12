@@ -1,0 +1,74 @@
+<footer class="site-footer" id="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="{{ '/' | relative_url }}" class="brand-logo footer-brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <polygon class="brand-mark-ring" points="16,4.6 25.9,10.3 25.9,21.7 16,27.4 6.1,21.7 6.1,10.3" fill="none" stroke-width="0.9" stroke-linejoin="round" />
+            <text class="brand-mark-text" x="16" y="19.6" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="-0.4">KC</text>
+          </svg>
+        </span>
+        <span class="brand-text">Karen Chau Designs</span>
+      </a>
+      <p class="footer-subtitle">{{ site.tagline }}</p>
+      <div class="footer-socials" aria-label="Social media and community links">
+        {% for item in site.data.site_links.socials %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip">{{ item.name }}</a>
+        {% endfor %}
+        {% for item in site.data.site_links.community %}
+          {% if item.name == 'Discord' or item.name == 'Ko-fi' %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip">{{ item.name }}</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{% include link-url.html url=site.links.learn %}">Learn &amp; Tutorials</a>
+        <a href="{% include link-url.html url=site.links.models %}">3D Model Catalog</a>
+        <a href="{% include link-url.html url=site.links.sell %}">Sell (Print &amp; Profit)</a>
+        <a href="{% include link-url.html url=site.links.blog %}">Blog &amp; Recaps</a>
+        <a href="{% include link-url.html url=site.links.about %}">About Me</a>
+        <a href="{% include link-url.html url=site.links.connect %}">Connect</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop &amp; Support</h3>
+        <a href="{% include link-url.html url=site.links.shop %}">Shop Hub</a>
+        <a href="{% include link-url.html url=site.links.shop_zazzle %}">Zazzle Products</a>
+        <a href="{% include link-url.html url=site.links.shop_3d_prints %}">3D Printed Products</a>
+        <a href="{% include link-url.html url=site.links.shop_supplies %}">Supplies &amp; Tools</a>
+        <a href="{% include link-url.html url=site.links.shop_filament %}">3D Printing Filament</a>
+        <a href="{% include link-url.html url=site.links.shop_promo_codes %}">Promo Codes &amp; Referrals</a>
+        <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer">Tip &amp; Support (Ko-fi)</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>3D Platforms</h3>
+        {% for p in site.data.site_links.platforms_3d %}
+          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ p.name }}</a>
+        {% endfor %}
+        <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer">Printables Store</a>
+        <a href="{{ site.data.site_links.support_links.linktree.url }}" target="_blank" rel="noopener noreferrer">Linktree</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p class="footer-disclosure">
+      As an Amazon Associate I earn from qualifying purchases. I may earn from your use of my other affiliate links at no additional cost to you. Thanks for your kindness &amp; support!
+    </p>
+    <div class="footer-legal-row">
+      <span class="footer-copy">&copy; {{ site.time | date: "%Y" }} {{ site.author }}.</span>
+      <nav class="footer-legal-links" aria-label="Legal">
+        <a href="{% include link-url.html url=site.links.privacy %}">Privacy Policy</a>
+        <a href="{% include link-url.html url=site.links.disclaimer %}">Disclaimer</a>
+        <a href="{% include link-url.html url=site.links.sell_license %}">Commercial License</a>
+      </nav>
+    </div>
+  </div>
+</footer>

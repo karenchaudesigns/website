@@ -1,1 +1,270 @@
+---
+layout: default
+title: "Home"
+description: "Discover all the ways to create, design, and grow with Karen Chau Designs -- 3D printable models, tutorials, commercial licensing, Zazzle gifts, and blog notes."
+nav_section: home
+show_announcement: true
+redirect_from:
+  - /home/
+  - /home.html
+---
 
+<div class="container">
+  <section class="hero-banner" id="home-hero">
+    <div class="hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">Welcome!</span>
+        <h1 class="hero-title">Explore your creative options</h1>
+        <p class="hero-description">
+          Discover all the ways to create, design, and grow with Karen Chau Designs &mdash; from collectible 3D printable models and beginner-friendly tutorials to commercial licensing and custom giftware.
+        </p>
+        <div class="hero-actions">
+          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary" id="hero-cta-catalog">Browse 3D Catalog &rarr;</a>
+          <a href="{% include link-url.html url=site.links.blog %}" class="btn" id="hero-cta-blog">Read the Blog</a>
+          <a href="{% include link-url.html url=site.links.about %}" class="btn btn--soft" id="hero-cta-about">About Karen</a>
+        </div>
+      </div>
+
+      <div class="hero-collage" aria-label="3D model catalog collections">
+        <a href="{{ site.links.models }}/categories/fan-favorites/" class="hero-collage-tile">
+          <img src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="Fan Favorites 3D models by Karen Chau Designs" width="800" height="800" />
+          <span class="hero-collage-label">Fan Favorites</span>
+        </a>
+        <a href="{{ site.links.models }}/categories/useful-prints/" class="hero-collage-tile">
+          <img src="{{ '/assets/images/home/cat-useful-prints.webp' | relative_url }}" alt="Useful Prints 3D models by Karen Chau Designs" width="800" height="800" />
+          <span class="hero-collage-label">Useful Prints</span>
+        </a>
+        <a href="{{ site.links.models }}/categories/gifts-decor/" class="hero-collage-tile">
+          <img src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="Gifts and Decor 3D models by Karen Chau Designs" width="800" height="800" />
+          <span class="hero-collage-label">Gifts &amp; Decor</span>
+        </a>
+        <a href="{{ site.links.models }}/categories/seasonal/" class="hero-collage-tile">
+          <img src="{{ '/assets/images/home/cat-seasonal.webp' | relative_url }}" alt="Seasonal 3D models by Karen Chau Designs" width="800" height="800" />
+          <span class="hero-collage-label">Seasonal</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="social-strip" aria-label="Community, socials, and 3D platforms">
+      <span class="social-strip-label">Community &amp; Platforms:</span>
+      <a href="https://discord.gg/pZBnvghgUk" target="_blank" rel="noopener noreferrer" class="chip-link">Discord</a>
+      <a href="https://www.youtube.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">YouTube</a>
+      <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Twitch</a>
+      <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener noreferrer" class="chip-link">MakerWorld</a>
+      <a href="https://www.printables.com/@karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Printables</a>
+      <a href="https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd" target="_blank" rel="noopener noreferrer" class="chip-link">Thangs</a>
+      <a href="https://ko-fi.com/kcd" target="_blank" rel="noopener noreferrer" class="chip-link">Ko-fi</a>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="pillars-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="pillars-heading">Creative Hubs</h2>
+        <p class="section-subtitle">Jump straight into tutorials, 3D printing downloads, gifts &amp; supplies, or commercial licensing.</p>
+      </div>
+    </div>
+
+    <div class="pillars-grid">
+      <article class="pillar-card" id="pillar-learn">
+        <div class="pillar-card-head">
+          <h3>Learn</h3>
+          <span class="pill pill--learn">Tutorials &amp; Guides</span>
+        </div>
+        <p>Discover video tutorials, Bambu Studio tips, Nomad Sculpt and Fusion walkthroughs, livestream clips, and creative workflow insights.</p>
+        <div class="pillar-links">
+          <a href="{% include link-url.html url=site.links.learn %}#tutorials" class="chip-link">Video Tutorials</a>
+          <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">Twitch Design Streams</a>
+          <a href="{% include link-url.html url=site.links.blog %}" class="chip-link">Read the Blog</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html url=site.links.learn %}" class="btn btn--primary btn--sm" id="pillar-learn-cta">Take a look &rarr;</a>
+        </div>
+      </article>
+
+      <article class="pillar-card" id="pillar-make">
+        <div class="pillar-card-head">
+          <h3>Make</h3>
+          <span class="pill pill--make">3D Model Catalog</span>
+        </div>
+        <p>Download free &amp; premium 3D models to print at home across MakerWorld, Printables, Thangs, and Cults3D.</p>
+        <div class="pillar-links">
+          <a href="{{ site.links.models }}/tag/?tag=squeaky" class="chip-link">TPU Squeaky Toys</a>
+          <a href="{{ site.links.models }}/tag/?tag=duck" class="chip-link">Ducks</a>
+          <a href="{{ site.links.models }}/tag/?tag=kawaii" class="chip-link">Kawaii Friends</a>
+          <a href="{{ site.links.models }}/tag/?tag=halloween" class="chip-link">Halloween</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary btn--sm" id="pillar-make-cta">Browse the 3D model catalog &rarr;</a>
+        </div>
+      </article>
+
+      <article class="pillar-card" id="pillar-shop">
+        <div class="pillar-card-head">
+          <h3>Shop</h3>
+          <span class="pill pill--shop">Gifts &amp; Supplies</span>
+        </div>
+        <p>Find cards, gifts, apparel, physical 3D prints, studio tools, and filament promo codes that support my creative work.</p>
+        <div class="pillar-links">
+          <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="chip-link">Zazzle Products</a>
+          <a href="{% include link-url.html url=site.links.shop_3d_prints %}" class="chip-link">3D Printed Products</a>
+          <a href="{% include link-url.html url=site.links.shop_supplies %}" class="chip-link">Supplies &amp; Tools</a>
+          <a href="{% include link-url.html url=site.links.shop_promo_codes %}" class="chip-link">Promo Codes</a>
+          <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer" class="chip-link">Printables Store</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html url=site.links.shop %}" class="btn btn--primary btn--sm" id="pillar-shop-cta">Explore Shop &rarr;</a>
+        </div>
+      </article>
+
+      <article class="pillar-card" id="pillar-sell">
+        <div class="pillar-card-head">
+          <h3>Sell</h3>
+          <span class="pill pill--sell">Print &amp; Profit</span>
+        </div>
+        <p>Become an authorized seller of physical 3D prints of my designs with commercial licensing, supporter perks, and seller directory visibility.</p>
+        <div class="pillar-links">
+          <a href="{% include link-url.html url=site.links.sell %}#steps" class="chip-link">4-Step Guide</a>
+          <a href="{% include link-url.html url=site.links.sell %}#membership" class="chip-link">Membership Plans</a>
+          <a href="{% include link-url.html url=site.links.sell_license %}" class="chip-link">License Terms</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html url=site.links.sell %}" class="btn btn--primary btn--sm" id="pillar-sell-cta">Become a seller &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="featured-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="featured-heading">New &amp; Featured</h2>
+        <p class="section-subtitle">Recent blog recaps, new 3D printable models, tutorial videos, and storefront updates.</p>
+      </div>
+    </div>
+
+    <div class="controls-row">
+      <div class="filter-bar" role="tablist" aria-label="Filter featured updates">
+        <button type="button" class="filter-btn is-active" data-home-filter="all">All</button>
+        <button type="button" class="filter-btn" data-home-filter="model">3D Models</button>
+        <button type="button" class="filter-btn" data-home-filter="video">Videos</button>
+        <button type="button" class="filter-btn" data-home-filter="blog">Blog</button>
+        <button type="button" class="filter-btn" data-home-filter="shop">Shop</button>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="home-featured-grid">
+      {% for item in site.data.featured %}
+        <article class="card" data-featured-type="{{ item.type }}">
+          {% if item.youtube_id %}
+            <div class="yt-frame-wrap">
+              <button
+                type="button"
+                class="yt-facade"
+                data-yt-embed="{{ item.youtube_id }}"
+                data-yt-title="{{ item.title | escape }}"
+                aria-label="Play YouTube video: {{ item.title | escape }}"
+              >
+                <img
+                  src="https://i.ytimg.com/vi/{{ item.youtube_id }}/hqdefault.jpg"
+                  alt="{{ item.title | escape }}"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                  class="yt-facade-thumb"
+                />
+                <span class="yt-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <polygon points="8,5 19,12 8,19" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          {% elsif item.image %}
+            <a href="{% include link-url.html url=item.primary_cta.url %}" class="card-media"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
+              <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy" decoding="async" />
+            </a>
+          {% endif %}
+
+          <div class="card-body">
+            <div class="card-meta">
+              {% if item.type == 'blog' %}
+                <span class="pill pill--blog">{{ item.badge }}</span>
+              {% elsif item.type == 'model' %}
+                <span class="pill pill--make">{{ item.badge }}</span>
+              {% elsif item.type == 'video' %}
+                <span class="pill pill--learn">{{ item.badge }}</span>
+              {% else %}
+                <span class="pill pill--shop">{{ item.badge }}</span>
+              {% endif %}
+              {% if item.date %}
+                <span>{{ item.date }}</span>
+              {% endif %}
+            </div>
+            <h3 class="card-title">
+              <a href="{% include link-url.html url=item.primary_cta.url %}"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}</a>
+            </h3>
+            <p class="card-desc">{{ item.description }}</p>
+            <div class="card-actions">
+              <a href="{% include link-url.html url=item.primary_cta.url %}" class="btn btn--primary btn--sm"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.primary_cta.label }} &rarr;</a>
+              {% if item.secondary_links %}
+                {% for sl in item.secondary_links %}
+                  <a href="{% include link-url.html url=sl.url %}" class="btn btn--soft btn--sm"{% if sl.external != false %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ sl.label }}</a>
+                {% endfor %}
+              {% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="ecosystem-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="ecosystem-heading">Explore the Karen Chau Designs Ecosystem</h2>
+        <p class="section-subtitle">Dedicated subdomains built for fast browsing across 3D models and long-form writing.</p>
+      </div>
+    </div>
+
+    <div class="ecosystem-grid">
+      <div class="ecosystem-card">
+        <div><span class="pill pill--make">models.karenchaudesigns.com</span></div>
+        <h3>3D Model Portfolio &amp; Catalog</h3>
+        <p>Search 177+ original models across Fan Favorites, Useful Prints, Gifts &amp; Decor, and Seasonal collections with direct links to MakerWorld, Printables, Thangs, and Cults3D.</p>
+        <div class="card-actions">
+          <a href="{{ site.links.models }}" class="btn btn--primary btn--sm">Visit 3D Catalog &rarr;</a>
+        </div>
+      </div>
+
+      <div class="ecosystem-card">
+        <div><span class="pill pill--blog">blog.karenchaudesigns.com</span></div>
+        <h3>Blog &amp; Studio Notes</h3>
+        <p>Read monthly recaps, print roundups, behind-the-scenes sculpting stories, and event takeaways from MRRF and 3DPrintopia.</p>
+        <div class="card-actions">
+          <a href="{{ site.links.blog }}" class="btn btn--primary btn--sm">Visit the Blog &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  (function() {
+    var btns = document.querySelectorAll('[data-home-filter]');
+    var cards = document.querySelectorAll('#home-featured-grid [data-featured-type]');
+    if (!btns.length || !cards.length) return;
+    btns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var filter = btn.getAttribute('data-home-filter');
+        btns.forEach(function(b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        cards.forEach(function(card) {
+          var t = card.getAttribute('data-featured-type');
+          card.style.display = (filter === 'all' || t === filter) ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>

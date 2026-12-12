@@ -1,0 +1,141 @@
+---
+layout: default
+title: "3D Printing Filament"
+description: "Filaments used by Karen Chau Designs including Polymaker (15% off code KARENCHAU), Overture Matte PLA, TPU, HS TPU, PETG, SUNLU, wood, and dual-color filaments."
+permalink: /shop/filament/
+nav_section: shop
+shop_tab: filament
+extra_css: /shop/shop.css
+redirect_from:
+  - /supplies/3d-printing-filament/
+  - /supplies/3d-printing-filament.html
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="{% include link-url.html url=site.links.shop %}">Shop</a>
+      <span aria-hidden="true">/</span>
+      <a href="{% include link-url.html url=site.links.shop_supplies %}">Supplies</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">3D Printing Filament</span>
+    </nav>
+    <span class="eyebrow">Shop &amp; Support</span>
+    <h1 class="hero-title">3D Printing Filament</h1>
+    <p class="hero-description">
+      My go-to PLA, Matte PLA, TPU, PETG, and specialty filaments for printing ducks, squeaky toys, and studio organizers.
+    </p>
+
+    {% include shop-subnav.html %}
+  </section>
+
+  <section class="section-block" aria-label="Affiliate disclosure">
+    <div class="callout-box">
+      I may earn from your use of my affiliate links at no additional cost to you. Thank you for supporting my designs!
+    </div>
+  </section>
+
+  <section class="section-block" aria-label="Filament brands">
+    <div class="filament-grid">
+      <article class="shop-panel">
+        <div class="promo-card-head">
+          <span class="pill pill--shop">15% Off First Order</span>
+          <h3>{{ site.data.shop.filament.polymaker.title }}</h3>
+        </div>
+        <p>{{ site.data.shop.filament.polymaker.subtitle }}</p>
+        <div class="promo-code-row">
+          <span class="promo-code-value">{{ site.data.shop.filament.polymaker.code }}</span>
+          <button type="button" class="btn btn--soft btn--sm" data-copy-text="{{ site.data.shop.filament.polymaker.code }}">Copy Code</button>
+        </div>
+        <ul class="link-list">
+          <li>
+            <a href="{{ site.data.shop.filament.polymaker.featured_url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+              <span>{{ site.data.shop.filament.polymaker.featured_label }}</span>
+              <span class="link-list-arrow">Shop &rarr;</span>
+            </a>
+          </li>
+        </ul>
+        <div class="panel-cta">
+          <a href="{{ site.data.shop.filament.polymaker.shop_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Shop Polymaker &rarr;</a>
+        </div>
+      </article>
+
+      <article class="shop-panel">
+        <div class="promo-card-head">
+          <span class="pill pill--make">Favorite Everyday Spools</span>
+          <h3>{{ site.data.shop.filament.overture.title }}</h3>
+        </div>
+        <p>
+          Pictured with <a href="{{ site.data.shop.filament.overture.featured_filament_url }}" target="_blank" rel="noopener noreferrer" class="inline-link">{{ site.data.shop.filament.overture.featured_filament_label }}</a>
+          and <a href="{{ site.data.shop.filament.overture.featured_model_url }}" target="_blank" rel="noopener noreferrer" class="inline-link">{{ site.data.shop.filament.overture.featured_model_label }}</a>.
+        </p>
+        <ul class="link-list">
+          {% for item in site.data.shop.filament.overture.amazon_links %}
+            <li>
+              <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+                <span>Overture {{ item.name }} (Amazon)</span>
+                <span class="link-list-arrow">&rarr;</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+        <div class="panel-cta">
+          <a href="{{ site.data.shop.filament.overture.shop_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Shop Overture &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="more-filament-heading">
+    <div class="shop-panel">
+      <div class="filament-highlight">
+        <div>
+          <span class="pill pill--learn">More Filament &amp; Storage</span>
+          <h2 class="section-title" id="more-filament-heading" style="margin-top: 0.5rem;">More Filament Picks</h2>
+          <p>Additional reliable spools I keep stocked on my racks for specialty finishes, wood effects, and dual-color prints.</p>
+          <ul class="link-list" style="margin-top: 0.85rem;">
+            {% for item in site.data.shop.filament.more.items %}
+              <li>
+                <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+                  <span>{{ item.name }}</span>
+                  <span class="link-list-arrow">Amazon &rarr;</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+          <div class="hero-actions">
+            <a href="{{ site.data.shop.filament.overture.featured_model_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">See Baby Ducks in 3D Catalog &rarr;</a>
+            <a href="{% include link-url.html url=site.links.shop_promo_codes %}" class="btn btn--sm">View All Promo Codes</a>
+          </div>
+        </div>
+
+        <div class="yt-frame-wrap">
+          <button
+            type="button"
+            class="yt-facade"
+            data-yt-embed="{{ site.data.shop.filament.more.youtube_id }}"
+            data-yt-title="{{ site.data.shop.filament.more.youtube_title | escape }}"
+            aria-label="Play YouTube video: {{ site.data.shop.filament.more.youtube_title | escape }}"
+          >
+            <img
+              src="https://i.ytimg.com/vi/{{ site.data.shop.filament.more.youtube_id }}/hqdefault.jpg"
+              alt="{{ site.data.shop.filament.more.youtube_title | escape }}"
+              width="480"
+              height="360"
+              loading="lazy"
+              decoding="async"
+              class="yt-facade-thumb"
+            />
+            <span class="yt-play-btn" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <polygon points="8,5 19,12 8,19" fill="currentColor" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

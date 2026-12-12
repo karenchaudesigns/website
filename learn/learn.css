@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Learn Module Stylesheet (self-contained for future repo split)
+   ========================================================================== */
+
+.learn-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.learn-quick-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.learn-quick-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cat-learn-fg);
+  box-shadow: var(--shadow-hover);
+}
+
+.learn-quick-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.learn-quick-card strong {
+  font-size: 0.96rem;
+  color: var(--text-primary);
+}
+
+.learn-quick-card p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.learn-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 1.35rem;
+}
+
+@media (max-width: 420px) {
+  .learn-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.series-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.series-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+}
+
+.series-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .series-card {
+    padding: 1.2rem;
+  }
+
+  .series-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.series-info h3 {
+  font-size: 1.3rem;
+  margin: 0.45rem 0 0.45rem;
+}
+
+.series-info p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 1rem;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 0.85rem;
+  margin-top: 1.15rem;
+}
+
+.episode-tile {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.episode-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.episode-body {
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+
+.episode-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.episode-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}

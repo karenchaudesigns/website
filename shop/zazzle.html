@@ -1,0 +1,85 @@
+---
+layout: default
+title: "Zazzle Print-on-Demand Products"
+description: "Shop Karen Chau Designs artwork on over 1000+ customizable Zazzle products: gifts, greeting cards, wedding stationery, party invites, and business cards."
+permalink: /shop/zazzle/
+nav_section: shop
+shop_tab: zazzle
+extra_css: /shop/shop.css
+redirect_from:
+  - /zazzle/
+  - /zazzle.html
+---
+
+<div class="container">
+  <section class="hero-banner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="{% include link-url.html url=site.links.shop %}">Shop</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Zazzle</span>
+    </nav>
+    <span class="eyebrow">Zazzle Marketplace</span>
+    <h1 class="hero-title">You can get my designs on over 1000+ product types</h1>
+    <p class="hero-description">
+      Designing print-on-demand products in the Zazzle marketplace since 2013 &mdash; from personalized gifts and greeting cards to party invitations and small business promotional items.
+    </p>
+    <div class="hero-actions">
+      <a href="{{ site.data.shop.zazzle.hero_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Explore All Designs on Zazzle &rarr;</a>
+    </div>
+
+    {% include shop-subnav.html %}
+  </section>
+
+  <section class="section-block" aria-labelledby="zazzle-collections-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="zazzle-collections-heading">Popular Product Categories</h2>
+        <p class="section-subtitle">Customize colors, photos, and text directly on Zazzle.</p>
+      </div>
+    </div>
+
+    <div class="shop-list-grid">
+      {% for cat in site.data.shop.zazzle.categories %}
+        <article class="shop-panel">
+          <div><span class="pill pill--shop">Zazzle Collection</span></div>
+          <h3>{{ cat.title }}</h3>
+          <p>{{ cat.subtitle }}</p>
+          <ul class="link-list">
+            {% for item in cat.items %}
+              <li>
+                <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="link-list-item">
+                  <span>{{ item.label }}</span>
+                  <span class="link-list-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+          <div class="panel-cta">
+            <a href="{{ cat.cta_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">{{ cat.cta_label }} &rarr;</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="zazzle-stores-heading">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="zazzle-stores-heading">Browse My Zazzle Stores</h2>
+        <p class="section-subtitle">Six curated storefronts tailored to hobbies, games, events, and studio favorites.</p>
+      </div>
+    </div>
+
+    <div class="zazzle-stores-grid">
+      {% for store in site.data.shop.zazzle.stores %}
+        <article class="store-card">
+          <h3>{{ store.name }}</h3>
+          <p>{{ store.desc }}</p>
+          <a href="{{ store.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--sm">Visit Store &rarr;</a>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+</div>

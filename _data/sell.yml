@@ -1,0 +1,85 @@
+steps:
+  - number: "01"
+    title: "Find 3D models you're interested in selling"
+    summary: "Look through my 3D model catalog -- browse by collection or by category."
+    considerations:
+      - "Your customers and what types of designs they may like"
+      - "If you already sell other products, whether these designs complement or diversify your lineup"
+    next_prompt: "If you found models you want to print and sell, proceed to Step 2."
+    cta:
+      label: "Browse my catalog"
+      url: "https://models.karenchaudesigns.com"
+      external: true
+
+  - number: "02"
+    title: "Print & test"
+    summary: "Many of my models come with .3mf files so you can easily print using the settings I tested with, and you should always run a test print to dial in your own printer setup."
+    considerations:
+      - "What filament colors to offer"
+      - "How much it costs in filament and other expenses"
+      - "How much your intended customer base would be willing to pay for each print"
+      - "How many you'd have to sell to make a profit"
+      - "How many you think you'd be able to sell in a month"
+    next_prompt: "If it printed to your satisfaction and you want to move forward with selling the 3D prints, proceed to Step 3."
+
+  - number: "03"
+    title: "Get the commercial license"
+    summary: "Read and make sure you understand and agree to comply with the terms of the Print & Profit membership. After joining, email me so we can get you set up with your new perks!"
+    considerations:
+      - "Review the full Print & Profit Commercial Use License terms"
+      - "Ask any questions via email or the contact form on the Connect page"
+    next_prompt: "Once your membership is active, you are ready for Step 4."
+    cta:
+      label: "Choose a Membership"
+      url: "#membership"
+      external: false
+    secondary_cta:
+      label: "Read License Terms"
+      url: "/sell/license/"
+      external: false
+
+  - number: "04"
+    title: "Start selling!"
+    summary: "If you're selling online, take nice photos of your 3D prints to help your customers understand exactly what they are getting."
+    considerations:
+      - "Tag me on social media when you share prints of my designs online or in person -- I'd love to share with my audience to help drive traffic to you!"
+      - "Request new models that you'd want to sell"
+    cta:
+      label: "Connect & Share Your Shop"
+      url: "/connect/"
+      external: false
+
+audiences:
+  - title: "For Makers & 3D Printing Business Owners"
+    description: "Earn from selling physical 3D prints of Karen Chau Designs original models locally at craft fairs and markets or in your online shop."
+  - title: "For Filament Sellers"
+    description: "Showcase your filament colors and finishes on a cute or functional Karen Chau Designs original 3D model -- great for product listings and marketing!"
+
+perks:
+  - "Get access to select premium models and private channels on Discord dedicated for supporters and sellers"
+  - "Have your Etsy shop or seller brand listed as an authorized seller*"
+  - "Have a chance for your shop to be featured on social media*"
+perk_footnote: "*As long as Karen Chau Designs 3D models are 3D printed and are for sale at your shop."
+
+platforms:
+  - name: "Ko-fi"
+    price: "$9.99/mo"
+    badge: "Best Value"
+    note: "Join Print & Profit directly on Ko-fi"
+    url: "https://ko-fi.com/kcd"
+  - name: "Thangs"
+    price: "$10/mo"
+    note: "Commercial membership via Thangs"
+    url: "https://thangs.com/designer/karenchaudesigns/memberships?affiliateCode=kcd"
+  - name: "Patreon"
+    price: "$10/mo"
+    note: "Monthly Print & Profit tier on Patreon"
+    url: "https://www.patreon.com/c/karenchaudesigns/membership"
+  - name: "MakerWorld"
+    price: "$10/mo"
+    note: "MakerWorld Commercial Membership"
+    url: "https://makerworld.com/@KCD3D#commercial-membership-open"
+  - name: "Printables"
+    price: "$10/mo"
+    note: "Printables Club Print & Profit tier"
+    url: "https://www.printables.com/@karenchaudesigns#join.@karenchaudesigns.1075"

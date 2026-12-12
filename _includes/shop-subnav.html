@@ -1,0 +1,8 @@
+<nav class="shop-subnav" aria-label="Shop sections">
+  <a href="{% include link-url.html url=site.links.shop %}" class="shop-subnav-link{% if page.shop_tab == 'overview' %} is-active{% endif %}"{% if page.shop_tab == 'overview' %} aria-current="page"{% endif %}>Shop Hub</a>
+  <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="shop-subnav-link{% if page.shop_tab == 'zazzle' %} is-active{% endif %}"{% if page.shop_tab == 'zazzle' %} aria-current="page"{% endif %}>Zazzle</a>
+  <a href="{% include link-url.html url=site.links.shop_3d_prints %}" class="shop-subnav-link{% if page.shop_tab == '3d-prints' %} is-active{% endif %}"{% if page.shop_tab == '3d-prints' %} aria-current="page"{% endif %}>3D Printed Products</a>
+  <a href="{% include link-url.html url=site.links.shop_supplies %}" class="shop-subnav-link{% if page.shop_tab == 'supplies' %} is-active{% endif %}"{% if page.shop_tab == 'supplies' %} aria-current="page"{% endif %}>Supplies &amp; Tools</a>
+  <a href="{% include link-url.html url=site.links.shop_filament %}" class="shop-subnav-link{% if page.shop_tab == 'filament' %} is-active{% endif %}"{% if page.shop_tab == 'filament' %} aria-current="page"{% endif %}>Filament</a>
+  <a href="{% include link-url.html url=site.links.shop_promo_codes %}" class="shop-subnav-link{% if page.shop_tab == 'promo-codes' %} is-active{% endif %}"{% if page.shop_tab == 'promo-codes' %} aria-current="page"{% endif %}>Promo Codes</a>
+</nav>
