@@ -26,9 +26,9 @@ redirect_from:
           3D print fun &amp; functional original models by Karen Chau Designs for commercial use! Follow four simple steps to test print, join a membership platform, and start selling.
         </p>
         <div class="hero-actions">
-          <a href="#membership" class="btn btn--primary">Become an Authorized Seller &rarr;</a>
-          <a href="{% include link-url.html url=site.links.sell_license %}" class="btn">Read License Terms</a>
-          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--soft">Browse 3D Catalog</a>
+          <a href="#membership" class="btn btn--primary">Become a Seller &rarr;</a>
+          <a href="{% include link-url.html url=site.links.sell_license %}" class="btn">License Terms</a>
+          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--soft">3D Catalog</a>
         </div>
       </div>
 
@@ -118,6 +118,15 @@ redirect_from:
         {{ site.data.sell.perk_footnote }}
         View current authorized sellers on the <a href="{% include link-url.html url=site.links.shop_3d_prints %}" class="inline-link">3D Printed Products</a> page.
       </p>
+      <div class="authorized-sellers-strip">
+        <span class="authorized-sellers-label">Featured Authorized Sellers:</span>
+        {% for s in site.data.shop.prints_3d.etsy_sellers %}
+          <a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="etsy" size="sm" %}<span>{{ s.name }}</span></a>
+        {% endfor %}
+        {% for r in site.data.shop.prints_3d.in_store_retailers %}
+          <a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" class="chip-link"><span>{{ r.name }} ({{ r.note }})</span></a>
+        {% endfor %}
+      </div>
     </div>
   </section>
 

@@ -4,9 +4,21 @@
 
 .learn-quick-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.9rem;
   margin-top: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .learn-quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .learn-quick-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .learn-quick-card {
@@ -32,6 +44,11 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
+}
+
+.learn-quick-card-head .pill {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .learn-quick-title {

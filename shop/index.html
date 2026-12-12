@@ -69,7 +69,7 @@ redirect_from:
     <div class="cards-grid">
       {% for f in site.data.shop.featured %}
         <article class="card">
-          <div class="card-media shop-card-media{% if f.media_fit == 'contain' %} shop-card-media--contain{% endif %}">
+          <div class="card-media shop-card-media shop-card-media--featured{% if f.media_fit == 'contain' %} shop-card-media--contain{% endif %}">
             <img src="{{ f.image | relative_url }}" alt="{{ f.title | escape }}" loading="lazy" decoding="async" />
           </div>
           <div class="card-body">

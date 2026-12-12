@@ -146,10 +146,39 @@
   color: var(--text-muted);
 }
 
+.authorized-sellers-strip {
+  margin-top: 0.95rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.authorized-sellers-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-right: 0.25rem;
+}
+
 .platforms-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1rem;
+}
+
+@media (min-width: 1120px) {
+  .platforms-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .platforms-grid .platform-card {
+    padding: 1.1rem;
+  }
 }
 
 .platform-card {
