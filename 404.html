@@ -33,7 +33,11 @@ permalink: /404.html
 
 <script>
   (function() {
+    var base = {{ site.baseurl | default: "" | jsonify }};
     var path = window.location.pathname || '';
+    if (base && path.indexOf(base) === 0) {
+      path = path.slice(base.length) || '/';
+    }
     var target = null;
     if (/^\/3d(\/|$)/i.test(path)) {
       target = {{ site.links.models | jsonify }};
