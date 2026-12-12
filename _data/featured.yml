@@ -76,7 +76,7 @@
     external: true
   secondary_links:
     - label: "Supplies & Tools"
-      url: "/shop/supplies/"
+      link_key: "shop_supplies"
       external: false
 
 - type: "video"

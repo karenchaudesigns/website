@@ -43,10 +43,13 @@ redirect_from:
         <div class="filament-brand-media">
           <img src="{{ '/assets/images/shop/filament-polymaker.webp' | relative_url }}" alt="Polymaker PolyLite PLA Starlight series spools and boxes" loading="lazy" />
         </div>
-        <div class="promo-card-head">
+        <div class="promo-card-top">
+          <div class="promo-brand-logo">
+            <img src="{{ '/assets/images/shop/brands/polymaker.webp' | relative_url }}" alt="Polymaker logo" loading="lazy" decoding="async" />
+          </div>
           <span class="pill pill--shop">15% Off First Order</span>
-          <h3>{{ site.data.shop.filament.polymaker.title }}</h3>
         </div>
+        <h3>{{ site.data.shop.filament.polymaker.title }}</h3>
         <p>{{ site.data.shop.filament.polymaker.subtitle }}</p>
         <div class="promo-code-row">
           <span class="promo-code-value">{{ site.data.shop.filament.polymaker.code }}</span>
@@ -66,13 +69,17 @@ redirect_from:
       </article>
 
       <article class="shop-panel">
-        <div class="filament-brand-media">
+        <div class="filament-media-pair">
+          <img src="{{ '/assets/images/shop/filament-overture-spool.webp' | relative_url }}" alt="Overture Matte Navy Blue PLA cardboard spool beside a geometric 3D print" loading="lazy" />
           <img src="{{ '/assets/images/shop/filament-overture-duck.webp' | relative_url }}" alt="Overture Matte Navy Blue PLA filament box and 3D printed Baby Duck" loading="lazy" />
         </div>
-        <div class="promo-card-head">
+        <div class="promo-card-top">
+          <div class="promo-brand-logo promo-brand-logo--dark">
+            <img src="{{ '/assets/images/shop/brands/overture.webp' | relative_url }}" alt="Overture 3D logo" loading="lazy" decoding="async" />
+          </div>
           <span class="pill pill--make">Favorite Everyday Spools</span>
-          <h3>{{ site.data.shop.filament.overture.title }}</h3>
         </div>
+        <h3>{{ site.data.shop.filament.overture.title }}</h3>
         <p>
           Pictured with <a href="{{ site.data.shop.filament.overture.featured_filament_url }}" target="_blank" rel="noopener noreferrer" class="inline-link">{{ site.data.shop.filament.overture.featured_filament_label }}</a>
           and <a href="{{ site.data.shop.filament.overture.featured_model_url }}" target="_blank" rel="noopener noreferrer" class="inline-link">{{ site.data.shop.filament.overture.featured_model_label }}</a>.

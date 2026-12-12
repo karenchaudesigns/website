@@ -1347,6 +1347,12 @@ summary:focus-visible {
   }
 }
 
+.about-photos-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
 .about-photo-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -1771,10 +1777,12 @@ summary:focus-visible {
 .brand-icon[data-brand="threads"],
 .brand-icon[data-brand="patreon"],
 .brand-icon[data-brand="zazzle"],
+.brand-icon[data-brand="github"],
 .brand-icon-badge[data-brand="x"],
 .brand-icon-badge[data-brand="tiktok"],
 .brand-icon-badge[data-brand="threads"],
-.brand-icon-badge[data-brand="patreon"]         { color: var(--text-primary); }
+.brand-icon-badge[data-brand="patreon"],
+.brand-icon-badge[data-brand="github"]          { color: var(--text-primary); }
 
 /* High-contrast platform accent colors (Dark Mode) */
 [data-theme="dark"] .brand-icon[data-brand="youtube"],
@@ -1841,4 +1849,45 @@ summary:focus-visible {
 .btn--primary .brand-icon,
 .btn--primary .brand-icon[data-brand] {
   color: var(--btn-primary-fg) !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .card:hover,
+  .pillar-card:hover,
+  .store-card:hover,
+  .platform-card:hover,
+  .learn-quick-card:hover,
+  .btn:hover,
+  .connect-row:hover,
+  .hero-collage-tile:hover,
+  .nav-icon-btn:hover,
+  .theme-toggle:hover,
+  .card:hover .card-media img,
+  .yt-facade:hover .yt-facade-thumb {
+    transform: none !important;
+  }
 }

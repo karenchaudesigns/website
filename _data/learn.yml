@@ -28,6 +28,12 @@ quick_links:
     url: "https://youtube.com/playlist?list=PLukROb5Ks070jUzhill_jv98yZYNpRrDq&si=5qsfQ0l94zEVkSSf"
     external: true
     badge: "Playlist"
+  - label: "Twitch Overlays"
+    icon: "github"
+    description: "Open-source OBS and Twitch stream overlays I've been vibe coding, including ChatDucks and Hype Train."
+    link_key: "twitch_overlays"
+    external: false
+    badge: "Open Source"
 
 videos:
   - id: "Z2gy-NFs2y8"

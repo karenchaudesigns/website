@@ -147,12 +147,12 @@ redirect_from:
     </div>
 
     <div class="controls-row">
-      <div class="filter-bar" role="tablist" aria-label="Filter featured updates">
-        <button type="button" class="filter-btn is-active" data-home-filter="all">All</button>
-        <button type="button" class="filter-btn" data-home-filter="model">3D Models</button>
-        <button type="button" class="filter-btn" data-home-filter="video">Videos</button>
-        <button type="button" class="filter-btn" data-home-filter="blog">Blog</button>
-        <button type="button" class="filter-btn" data-home-filter="shop">Shop</button>
+      <div class="filter-bar" role="group" aria-label="Filter featured updates">
+        <button type="button" class="filter-btn is-active" aria-pressed="true" data-home-filter="all">All</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-home-filter="model">3D Models</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-home-filter="video">Videos</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-home-filter="blog">Blog</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-home-filter="shop">Shop</button>
       </div>
     </div>
 
@@ -213,7 +213,9 @@ redirect_from:
               <a href="{% include link-url.html url=item.primary_cta.url %}" class="btn btn--primary btn--sm"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.primary_cta.label }} &rarr;</a>
               {% if item.secondary_links %}
                 {% for sl in item.secondary_links %}
-                  <a href="{% include link-url.html url=sl.url %}" class="btn btn--soft btn--sm"{% if sl.external != false %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ sl.label }}</a>
+                  {% assign sl_url = sl.url %}
+                  {% if sl.link_key %}{% assign sl_url = site.links[sl.link_key] %}{% endif %}
+                  <a href="{% include link-url.html url=sl_url %}" class="btn btn--soft btn--sm"{% if sl.external != false %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ sl.label }}</a>
                 {% endfor %}
               {% endif %}
             </div>
@@ -261,8 +263,12 @@ redirect_from:
     btns.forEach(function(btn) {
       btn.addEventListener('click', function() {
         var filter = btn.getAttribute('data-home-filter');
-        btns.forEach(function(b) { b.classList.remove('is-active'); });
+        btns.forEach(function(b) {
+          b.classList.remove('is-active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('is-active');
+        btn.setAttribute('aria-pressed', 'true');
         cards.forEach(function(card) {
           var t = card.getAttribute('data-featured-type');
           card.style.display = (filter === 'all' || t === filter) ? '' : 'none';

@@ -16,9 +16,11 @@ website/
 │   ├── site_links.yml          # Community, social, 3D platform, and Ko-fi support links
 │   ├── featured.yml            # Homepage "New & Featured" feed
 │   ├── learn.yml               # Learn quick links, 11 tutorial videos & 2 video series
+│   ├── overlays.yml            # Open-source Twitch & OBS overlay repositories
 │   ├── sell.yml                # Print & Profit 4-step guide, perks, and membership tiers
 │   └── shop.yml                # Shop pillars, Zazzle stores/items, 3D prints, supplies, filament & promo codes
 ├── _includes/
+│   ├── brand-icon.html         # Reusable SVG logos for social, 3D, and open-source platforms
 │   ├── header.html             # Sticky navigation bar + KC hex mark (reads site.links.*)
 │   ├── footer.html             # Multi-column footer + disclosures
 │   ├── link-url.html           # Resolves relative paths or full external subdomain URLs
@@ -26,20 +28,22 @@ website/
 │   ├── theme-toggle.html       # Light/dark toggle synced via localStorage ('kcd-theme')
 │   └── youtube-card.html       # Click-to-play YouTube facade with chapters & model links
 ├── _layouts/
-│   └── default.html            # Base HTML shell, theme bootstrap, GA4, shared scripts
+│   └── default.html            # Base HTML shell, theme bootstrap, OG/Twitter/JSON-LD, GA4, shared scripts
 ├── assets/
 │   ├── favicon.svg             # Shared KCD favicon
+│   ├── apple-touch-icon.png    # iOS home-screen touch icon
 │   ├── css/style.css           # Core Crisp Maker Lab design tokens & shared components
-│   └── images/                 # Local optimized photography & model thumbnails
+│   └── images/                 # Local photography, OG preview card & shop brand logos (brands/)
 ├── learn/                      # Modular Learn section (/learn/, learn.css)
+├── twitch/                     # Twitch Overlays hub (/twitch/overlays/)
 ├── sell/                       # Modular Sell section (/sell/, /sell/license/, sell.css)
 ├── shop/                       # Modular Shop section (/shop/*, shop.css)
 ├── about/                      # About Me (/about/)
 ├── connect/                    # Community directory & embedded contact form (/connect/)
 ├── legal/                      # Privacy Policy (/legal/privacy-policy/) & Disclaimer (/legal/disclaimer/)
-├── redirects/                  # Legacy Google Sites URL redirects (/blog/, /3d/, /ducks/, /tip/, etc.)
+├── redirects/                  # Legacy Google Sites URL redirects (/blog/*, /3d/*, /ducks/, /tip/, etc.)
+├── robots.txt                  # Search engine rules pointing to sitemap.xml
 ├── 404.html                    # Custom 404 page + client-side /3d/* and /blog/* fallback redirect
-├── CNAME                       # www.karenchaudesigns.com
 └── Gemfile                     # github-pages & webrick dependencies
 ```
 
