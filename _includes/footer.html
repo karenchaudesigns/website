@@ -14,12 +14,16 @@
       <p class="footer-subtitle">{{ site.tagline }}</p>
       <div class="footer-socials" aria-label="Social media and community links">
         {% for item in site.data.site_links.socials %}
-          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip">{{ item.name }}</a>
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip" aria-label="{{ item.name }}">
+            {% include brand-icon.html name=item.icon size="sm" %}
+            <span>{{ item.name }}</span>
+          </a>
         {% endfor %}
         {% for item in site.data.site_links.community %}
-          {% if item.name == 'Discord' or item.name == 'Ko-fi' %}
-            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip">{{ item.name }}</a>
-          {% endif %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="footer-social-chip" aria-label="{{ item.name }}">
+            {% include brand-icon.html name=item.icon size="sm" %}
+            <span>{{ item.name }}</span>
+          </a>
         {% endfor %}
       </div>
     </div>
@@ -39,21 +43,24 @@
       <div class="footer-col">
         <h3>Shop &amp; Support</h3>
         <a href="{% include link-url.html url=site.links.shop %}">Shop Hub</a>
-        <a href="{% include link-url.html url=site.links.shop_zazzle %}">Zazzle Products</a>
+        <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="footer-link-with-icon">{% include brand-icon.html name="zazzle" size="sm" %}<span>Zazzle Products</span></a>
         <a href="{% include link-url.html url=site.links.shop_3d_prints %}">3D Printed Products</a>
         <a href="{% include link-url.html url=site.links.shop_supplies %}">Supplies &amp; Tools</a>
         <a href="{% include link-url.html url=site.links.shop_filament %}">3D Printing Filament</a>
         <a href="{% include link-url.html url=site.links.shop_promo_codes %}">Promo Codes &amp; Referrals</a>
-        <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer">Tip &amp; Support (Ko-fi)</a>
+        <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>Tip &amp; Support (Ko-fi)</span></a>
       </div>
 
       <div class="footer-col">
         <h3>3D Platforms</h3>
         {% for p in site.data.site_links.platforms_3d %}
-          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ p.name }}</a>
+          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">
+            {% include brand-icon.html name=p.icon size="sm" %}
+            <span>{{ p.name }}</span>
+          </a>
         {% endfor %}
-        <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer">Printables Store</a>
-        <a href="{{ site.data.site_links.support_links.linktree.url }}" target="_blank" rel="noopener noreferrer">Linktree</a>
+        <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="printables" size="sm" %}<span>Printables Store</span></a>
+        <a href="{{ site.data.site_links.support_links.linktree.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="linktree" size="sm" %}<span>Linktree</span></a>
       </div>
     </div>
   </div>

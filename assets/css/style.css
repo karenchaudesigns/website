@@ -974,6 +974,15 @@ summary:focus-visible {
   transform: scale(1.03);
 }
 
+.card-media--contain {
+  background-color: #FFFFFF;
+}
+
+.card-media--contain img {
+  object-fit: contain;
+  padding: 0.65rem;
+}
+
 .card-body {
   padding: 1.15rem 1.25rem 1.25rem;
   display: flex;
@@ -1377,26 +1386,49 @@ summary:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.55rem 0.75rem;
+  padding: 0.6rem 0.75rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-subtle);
-  transition: border-color 0.16s ease, background-color 0.16s ease;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
 }
 
 .connect-row:hover {
   border-color: var(--accent-primary);
   background-color: var(--accent-soft);
+  transform: translateY(-1px);
+}
+
+.connect-row-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.connect-row-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .connect-row strong {
   color: var(--text-primary);
-  font-size: 0.92rem;
+  font-size: 0.94rem;
+  line-height: 1.25;
 }
 
-.connect-row span {
-  font-size: 0.8rem;
+.connect-row small {
+  font-size: 0.79rem;
   color: var(--text-muted);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.connect-row-arrow {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
 }
 
 .form-frame-card {
@@ -1498,7 +1530,7 @@ summary:focus-visible {
 }
 
 .footer-brand {
-  max-width: 310px;
+  max-width: 340px;
 }
 
 .footer-brand-logo {
@@ -1514,22 +1546,27 @@ summary:focus-visible {
 .footer-socials {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.42rem;
 }
 
 .footer-social-chip {
-  padding: 0.22rem 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
   border-radius: 999px;
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-subtle);
   color: var(--text-secondary);
-  font-size: 0.76rem;
+  font-size: 0.77rem;
   font-weight: 600;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
 }
 
 .footer-social-chip:hover {
   border-color: var(--accent-primary);
   color: var(--link-pink);
+  background-color: var(--accent-soft);
 }
 
 .footer-cols {
@@ -1541,8 +1578,8 @@ summary:focus-visible {
 .footer-col {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
-  min-width: 140px;
+  gap: 0.4rem;
+  min-width: 145px;
 }
 
 .footer-col h3 {
@@ -1557,6 +1594,12 @@ summary:focus-visible {
 .footer-col a {
   font-size: 0.88rem;
   color: var(--text-secondary);
+}
+
+.footer-link-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
 }
 
 .footer-col a:hover {
@@ -1595,4 +1638,167 @@ summary:focus-visible {
 
 .footer-legal-links a:hover {
   color: var(--link-pink);
+}
+
+/* ==========================================================================
+   Official Brand Logos & Icon Badges
+   ========================================================================== */
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  color: currentColor;
+}
+
+.brand-icon--sm {
+  width: 0.88rem;
+  height: 0.88rem;
+}
+
+.brand-icon--md {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.brand-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.brand-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 10px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.brand-icon-badge--sm {
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 8px;
+}
+
+.brand-icon-badge .brand-icon {
+  width: 1.12rem;
+  height: 1.12rem;
+}
+
+.brand-icon-badge--sm .brand-icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+/* High-contrast platform accent colors (Light Mode) */
+.brand-icon[data-brand="youtube"],
+.brand-icon-badge[data-brand="youtube"]         { color: #D90000; }
+.brand-icon[data-brand="discord"],
+.brand-icon-badge[data-brand="discord"]         { color: #5865F2; }
+.brand-icon[data-brand="twitch"],
+.brand-icon-badge[data-brand="twitch"]          { color: #7C3AED; }
+.brand-icon[data-brand="instagram"],
+.brand-icon-badge[data-brand="instagram"]       { color: #C2186A; }
+.brand-icon[data-brand="bluesky"],
+.brand-icon-badge[data-brand="bluesky"]         { color: #0275D8; }
+.brand-icon[data-brand="kofi"],
+.brand-icon-badge[data-brand="kofi"]            { color: #E5484D; }
+.brand-icon[data-brand="facebook"],
+.brand-icon-badge[data-brand="facebook"]        { color: #1877F2; }
+.brand-icon[data-brand="makerworld"],
+.brand-icon-badge[data-brand="makerworld"]      { color: #008A38; }
+.brand-icon[data-brand="printables"],
+.brand-icon-badge[data-brand="printables"]      { color: #DF4B16; }
+.brand-icon[data-brand="thangs"],
+.brand-icon-badge[data-brand="thangs"]          { color: #1B4ED1; }
+.brand-icon[data-brand="cults3d"],
+.brand-icon-badge[data-brand="cults3d"]         { color: #7424D6; }
+.brand-icon[data-brand="thingiverse"],
+.brand-icon-badge[data-brand="thingiverse"]     { color: #1D72D6; }
+.brand-icon[data-brand="linktree"],
+.brand-icon-badge[data-brand="linktree"]        { color: #1A8F34; }
+.brand-icon[data-brand="etsy"],
+.brand-icon-badge[data-brand="etsy"]            { color: #D55312; }
+.brand-icon[data-brand="x"],
+.brand-icon[data-brand="tiktok"],
+.brand-icon[data-brand="threads"],
+.brand-icon[data-brand="patreon"],
+.brand-icon[data-brand="zazzle"],
+.brand-icon-badge[data-brand="x"],
+.brand-icon-badge[data-brand="tiktok"],
+.brand-icon-badge[data-brand="threads"],
+.brand-icon-badge[data-brand="patreon"]         { color: var(--text-primary); }
+
+/* High-contrast platform accent colors (Dark Mode) */
+[data-theme="dark"] .brand-icon[data-brand="youtube"],
+[data-theme="dark"] .brand-icon-badge[data-brand="youtube"]         { color: #FF6B6B; }
+[data-theme="dark"] .brand-icon[data-brand="discord"],
+[data-theme="dark"] .brand-icon-badge[data-brand="discord"]         { color: #8D99FF; }
+[data-theme="dark"] .brand-icon[data-brand="twitch"],
+[data-theme="dark"] .brand-icon-badge[data-brand="twitch"]          { color: #B993FF; }
+[data-theme="dark"] .brand-icon[data-brand="instagram"],
+[data-theme="dark"] .brand-icon-badge[data-brand="instagram"]       { color: #FF7EB8; }
+[data-theme="dark"] .brand-icon[data-brand="bluesky"],
+[data-theme="dark"] .brand-icon-badge[data-brand="bluesky"]         { color: #5EB4FF; }
+[data-theme="dark"] .brand-icon[data-brand="kofi"],
+[data-theme="dark"] .brand-icon-badge[data-brand="kofi"]            { color: #FF8585; }
+[data-theme="dark"] .brand-icon[data-brand="facebook"],
+[data-theme="dark"] .brand-icon-badge[data-brand="facebook"]        { color: #69A9FF; }
+[data-theme="dark"] .brand-icon[data-brand="makerworld"],
+[data-theme="dark"] .brand-icon-badge[data-brand="makerworld"]      { color: #4AE085; }
+[data-theme="dark"] .brand-icon[data-brand="printables"],
+[data-theme="dark"] .brand-icon-badge[data-brand="printables"]      { color: #FF8E63; }
+[data-theme="dark"] .brand-icon[data-brand="thangs"],
+[data-theme="dark"] .brand-icon-badge[data-brand="thangs"]          { color: #78A3FF; }
+[data-theme="dark"] .brand-icon[data-brand="cults3d"],
+[data-theme="dark"] .brand-icon-badge[data-brand="cults3d"]         { color: #C28FFF; }
+[data-theme="dark"] .brand-icon[data-brand="thingiverse"],
+[data-theme="dark"] .brand-icon-badge[data-brand="thingiverse"]     { color: #6FB5FF; }
+[data-theme="dark"] .brand-icon[data-brand="linktree"],
+[data-theme="dark"] .brand-icon-badge[data-brand="linktree"]        { color: #59F073; }
+[data-theme="dark"] .brand-icon[data-brand="etsy"],
+[data-theme="dark"] .brand-icon-badge[data-brand="etsy"]            { color: #FF945E; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-icon[data-brand="youtube"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="youtube"]         { color: #FF6B6B; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="discord"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="discord"]         { color: #8D99FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="twitch"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="twitch"]          { color: #B993FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="instagram"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="instagram"]       { color: #FF7EB8; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="bluesky"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="bluesky"]         { color: #5EB4FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="kofi"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="kofi"]            { color: #FF8585; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="facebook"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="facebook"]        { color: #69A9FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="makerworld"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="makerworld"]      { color: #4AE085; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="printables"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="printables"]      { color: #FF8E63; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="thangs"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="thangs"]          { color: #78A3FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="cults3d"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="cults3d"]         { color: #C28FFF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="thingiverse"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="thingiverse"]     { color: #6FB5FF; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="linktree"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="linktree"]        { color: #59F073; }
+  :root:not([data-theme="light"]) .brand-icon[data-brand="etsy"],
+  :root:not([data-theme="light"]) .brand-icon-badge[data-brand="etsy"]            { color: #FF945E; }
+}
+
+/* Always keep icons white inside solid pink primary CTA buttons */
+.btn--primary .brand-icon,
+.btn--primary .brand-icon[data-brand] {
+  color: #FFFFFF !important;
 }

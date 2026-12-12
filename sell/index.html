@@ -130,7 +130,7 @@ redirect_from:
       {% for p in site.data.sell.platforms %}
         <article class="platform-card{% if p.badge %} platform-card--featured{% endif %}">
           <div class="platform-card-top">
-            <h3>{{ p.name }}</h3>
+            <h3 class="platform-title-with-icon">{% if p.icon %}<span class="brand-icon-badge brand-icon-badge--sm" data-brand="{{ p.icon }}" aria-hidden="true">{% include brand-icon.html name=p.icon size="sm" %}</span>{% endif %}<span>{{ p.name }}</span></h3>
             {% if p.badge %}
               <span class="pill pill--shop">{{ p.badge }}</span>
             {% else %}

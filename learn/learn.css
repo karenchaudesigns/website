@@ -34,6 +34,13 @@
   gap: 0.5rem;
 }
 
+.learn-quick-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
 .learn-quick-card strong {
   font-size: 0.96rem;
   color: var(--text-primary);
