@@ -27,7 +27,7 @@ pillars:
 featured:
   - badge: "Storefront"
     title: "Amazon Storefront"
-    description: "I'm starting to set up an Amazon storefront to share products I use -- office favorites, maker gear, content creation tools, and more."
+    description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
     image: "/assets/images/shop/amazon-storefront.webp"
     media_fit: "contain"
     links:
@@ -36,7 +36,7 @@ featured:
         primary: true
   - badge: "Zazzle"
     title: "Custom Text Cute Little Snowduck Mug"
-    description: "Default text says \"Let it snow\" 3 times around the mug -- customizable with your own text and font style. Enjoy warm winter drinks with a cute snowman duck!"
+    description: "Default text says \"Let it snow\" 3 times around the mug — customizable with your own text and font style. Enjoy warm winter drinks with a cute snowman duck!"
     image: "/assets/images/shop/snowduck-mug.webp"
     links:
       - label: "Customize This Mug"
@@ -172,7 +172,7 @@ promo_codes:
     logo: "/assets/images/shop/brands/epidemic-sound.webp"
     logo_alt: "Epidemic Sound logo"
     offer: "Free trial"
-    description: "I use Epidemic Sound for background music and sound effects in my videos -- the DaVinci Resolve integration speeds up testing clips right on the timeline."
+    description: "I use Epidemic Sound for background music and sound effects in my videos — the DaVinci Resolve integration speeds up testing clips right on the timeline."
     cta_label: "Start Free Trial"
     url: "https://share.epidemicsound.com/pt2sd2"
   - brand: "Biqu"
@@ -220,7 +220,7 @@ promo_codes:
     logo: "/assets/images/shop/brands/board-game-arena.svg"
     logo_alt: "Board Game Arena logo"
     offer: "Free Signup"
-    description: "Want to play board games with us on Board Game Arena? It's free -- sign up with my referral link so they know I sent you."
+    description: "Want to play board games with us on Board Game Arena? It's free — sign up with my referral link so they know I sent you."
     cta_label: "Join Board Game Arena"
     url: "https://boardgamearena.com/?sp=dathl"
 

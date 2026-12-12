@@ -1,7 +1,7 @@
 steps:
   - number: "01"
     title: "Find 3D models you're interested in selling"
-    summary: "Look through my 3D model catalog -- browse by collection or by category."
+    summary: "Look through my 3D model catalog — browse by collection or by category."
     considerations:
       - "Your customers and what types of designs they may like"
       - "If you already sell other products, whether these designs complement or diversify your lineup"
@@ -42,7 +42,7 @@ steps:
     title: "Start selling!"
     summary: "If you're selling online, take nice photos of your 3D prints to help your customers understand exactly what they are getting."
     considerations:
-      - "Tag me on social media when you share prints of my designs online or in person -- I'd love to share with my audience to help drive traffic to you!"
+      - "Tag me on social media when you share prints of my designs online or in person — I'd love to share with my audience to help drive traffic to you!"
       - "Request new models that you'd want to sell"
     cta:
       label: "Connect & Share Your Shop"
@@ -53,7 +53,7 @@ audiences:
   - title: "For Makers & 3D Printing Business Owners"
     description: "Earn from selling physical 3D prints of Karen Chau Designs original models locally at craft fairs and markets or in your online shop."
   - title: "For Filament Sellers"
-    description: "Showcase your filament colors and finishes on a cute or functional Karen Chau Designs original 3D model -- great for product listings and marketing!"
+    description: "Showcase your filament colors and finishes on a cute or functional Karen Chau Designs original 3D model — great for product listings and marketing!"
 
 perks:
   - "Get access to select premium models and private channels on Discord dedicated for supporters and sellers"
@@ -65,8 +65,8 @@ platforms:
   - name: "Ko-fi"
     icon: "kofi"
     price: "$9.99/mo"
-    badge: "Best Value"
-    note: "Join Print & Profit directly on Ko-fi"
+    badge: "Supports Me Most"
+    note: "Zero platform fees on Ko-fi"
     url: "https://ko-fi.com/kcd"
   - name: "Thangs"
     icon: "thangs"

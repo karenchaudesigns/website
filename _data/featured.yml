@@ -1,3 +1,37 @@
+- type: "model"
+  badge: "New Model"
+  title: "Quackmas Tree"
+  date: "December 2026"
+  description: "A festive 3D-printed display tree designed to showcase teeny tiny winter ducks — print it for holiday shelves or desk decor."
+  image: "/assets/images/home/model-quackmas-tree.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/1948208-quackmas-tree/"
+    external: false
+  secondary_links:
+    - label: "MakerWorld"
+      url: "https://makerworld.com/en/models/3778261-quackmas-tree-duck-display-christmas-tree"
+    - label: "Printables"
+      url: "https://www.printables.com/model/1948208-quackmas-tree-duck-display-christmas-tree"
+
+- type: "model"
+  badge: "Holiday Gift"
+  title: "Small Gift Box w/ Insert for Up to 8 AA Batteries"
+  date: "December 2026"
+  description: "Be the hero this holiday season and ensure no one's gifts are short on batteries — complete with a ribbon-ready gift box."
+  image: "/assets/images/home/model-battery-gift-box.webp"
+  primary_cta:
+    label: "View in 3D Catalog"
+    url: "https://models.karenchaudesigns.com/model/666268-small-gift-box-w-insert-for-up-to-8-aa-batteries/"
+    external: false
+  secondary_links:
+    - label: "Printables"
+      url: "https://www.printables.com/model/666268-small-gift-box-w-insert-for-up-to-8-aa-batteries"
+    - label: "Thangs"
+      url: "https://than.gs/m/971228?affiliateCode=kcd"
+    - label: "Cults3D"
+      url: "https://cults3d.com/en/3d-model/various/small-gift-box-w-insert-for-up-to-8-aa-batteries"
+
 - type: "blog"
   badge: "Blog Recap"
   title: "Monthly Recap: October 2026"
@@ -7,7 +41,7 @@
   primary_cta:
     label: "Read more"
     url: "https://blog.karenchaudesigns.com/2026/11/02/monthly-recap-october-2026/"
-    external: true
+    external: false
 
 - type: "video"
   badge: "New Video"
@@ -21,7 +55,7 @@
   secondary_links:
     - label: "Halloween Collection"
       url: "https://models.karenchaudesigns.com/tag/?tag=halloween"
-      external: true
+      external: false
 
 - type: "model"
   badge: "New Model"
@@ -31,7 +65,7 @@
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/"
-    external: true
+    external: false
   secondary_links:
     - label: "Printables"
       url: "https://www.printables.com/model/1850515-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki"
@@ -48,7 +82,7 @@
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/somewhat-realistic-hand-model-includes-kawaii-face-variation/"
-    external: true
+    external: false
   secondary_links:
     - label: "Printables"
       url: "https://www.printables.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face"
@@ -62,12 +96,12 @@
   primary_cta:
     label: "Read more"
     url: "https://blog.karenchaudesigns.com/2026/09/30/monthly-recap-september-2026/"
-    external: true
+    external: false
 
 - type: "shop"
-  badge: "Announcement"
+  badge: "Storefront"
   title: "Amazon Storefront"
-  description: "I'm starting to set up an Amazon storefront to share products I use -- check it out!"
+  description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
   image: "/assets/images/shop/amazon-storefront.webp"
   media_fit: "contain"
   primary_cta:

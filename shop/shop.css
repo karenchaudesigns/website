@@ -155,8 +155,20 @@
 }
 
 .promo-brand-logo--dark {
-  background-color: #0D1017;
+  background-color: #090D16;
   border-color: #2A3244;
+}
+
+[data-theme="dark"] .promo-brand-logo--dark {
+  border-color: #4A5A7E;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .promo-brand-logo--dark {
+    border-color: #4A5A7E;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
 }
 
 .promo-brand-logo img {
@@ -300,6 +312,10 @@
 .shop-card-media {
   aspect-ratio: 1 / 1;
   background-color: var(--bg-subtle);
+}
+
+.shop-card-media--featured {
+  aspect-ratio: 4 / 3;
 }
 
 .shop-card-media--contain {

@@ -14,7 +14,7 @@ quick_links:
   - label: "Read the Blog"
     description: "Monthly recaps, 3D printing ideas, and behind-the-scenes studio notes."
     url: "https://blog.karenchaudesigns.com/"
-    external: true
+    external: false
     badge: "Blog"
   - label: "Watch Demos on YouTube"
     icon: "youtube"
@@ -54,7 +54,7 @@ videos:
     category: "streaming"
     category_label: "Streaming & Workflow"
     title: "How to Clip & Share Twitch VODs to Social Media (No Editing Software!)"
-    description: "Turn your Twitch streams into Instagram Reels, TikToks, and YouTube Shorts with zero extra apps -- just open your Twitch dashboard in the browser and follow these steps."
+    description: "Turn your Twitch streams into Instagram Reels, TikToks, and YouTube Shorts with zero extra apps — just open your Twitch dashboard in the browser and follow these steps."
     watch_url: "https://youtu.be/7MCo4ZNlbjc"
 
   - id: "vBc3MmtFpw8"
@@ -85,7 +85,7 @@ videos:
     related_links:
       - label: "View Glueless Pin Mounting Slot Model"
         url: "https://models.karenchaudesigns.com/model/glueless-pin-mounting-slot/"
-        external: true
+        external: false
 
   - id: "SjLDxPeIwko"
     category: "bambu-studio"
@@ -152,9 +152,9 @@ videos:
       - time: "00:00"
         title: "Intro | Google Sites and a few opening thoughts"
       - time: "01:15"
-        title: "What I recently helped build on Google Sites and why -- mitch3D.com"
+        title: "What I recently helped build on Google Sites and why — mitch3D.com"
       - time: "05:07"
-        title: "Portfolio & small business examples -- karenchaudesigns.com & chicagobowlersshop.com"
+        title: "Portfolio & small business examples — karenchaudesigns.com & chicagobowlersshop.com"
       - time: "09:54"
         title: "What you need to get started with Google Sites"
       - time: "11:27"

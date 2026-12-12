@@ -19,7 +19,7 @@ plugins:
 announcement:
   enabled: true
   badge: "New"
-  text: "Explore the new 3D Model Catalog — 177+ original prints!"
+  text: "Explore the 3D Model Catalog — 175+ original prints!"
   cta_label: "Browse Catalog"
   cta_url: "https://models.karenchaudesigns.com"
 
