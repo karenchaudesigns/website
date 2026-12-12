@@ -24,7 +24,11 @@ redirect_from:
 
     <div class="learn-quick-grid">
       {% for q in site.data.learn.quick_links %}
-        <a href="{{ q.url }}" target="_blank" rel="noopener noreferrer" class="learn-quick-card">
+        {% assign q_url = q.url %}
+        {% if q.link_key %}
+          {% assign q_url = site.links[q.link_key] %}
+        {% endif %}
+        <a href="{% include link-url.html url=q_url %}"{% if q.external %} target="_blank" rel="noopener noreferrer"{% endif %} class="learn-quick-card">
           <div class="learn-quick-card-head">
             <span class="learn-quick-title">{% if q.icon %}{% include brand-icon.html name=q.icon size="md" %}{% endif %}<strong>{{ q.label }}</strong></span>
             <span class="pill pill--learn">{{ q.badge }}</span>
@@ -44,13 +48,13 @@ redirect_from:
     </div>
 
     <div class="controls-row">
-      <div class="filter-bar" role="tablist" aria-label="Filter tutorials by topic">
-        <button type="button" class="filter-btn is-active" data-learn-filter="all">All ({{ site.data.learn.videos.size }})</button>
-        <button type="button" class="filter-btn" data-learn-filter="bambu-studio">Bambu Studio</button>
-        <button type="button" class="filter-btn" data-learn-filter="3d-modeling">3D Modeling</button>
-        <button type="button" class="filter-btn" data-learn-filter="streaming">Streaming &amp; Workflow</button>
-        <button type="button" class="filter-btn" data-learn-filter="design-tools">Design Tools</button>
-        <button type="button" class="filter-btn" data-learn-filter="talks">Talks &amp; Features</button>
+      <div class="filter-bar" role="group" aria-label="Filter tutorials by topic">
+        <button type="button" class="filter-btn is-active" aria-pressed="true" data-learn-filter="all">All ({{ site.data.learn.videos.size }})</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-learn-filter="bambu-studio">Bambu Studio</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-learn-filter="3d-modeling">3D Modeling</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-learn-filter="streaming">Streaming &amp; Workflow</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-learn-filter="design-tools">Design Tools</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-learn-filter="talks">Talks &amp; Features</button>
       </div>
       <div class="search-wrap">
         <input type="search" id="learn-search" class="search-input" placeholder="Search tutorials..." aria-label="Search tutorials" />
@@ -179,8 +183,12 @@ redirect_from:
     btns.forEach(function(btn) {
       btn.addEventListener('click', function() {
         activeCat = btn.getAttribute('data-learn-filter');
-        btns.forEach(function(b) { b.classList.remove('is-active'); });
+        btns.forEach(function(b) {
+          b.classList.remove('is-active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('is-active');
+        btn.setAttribute('aria-pressed', 'true');
         filterTutorials();
       });
     });

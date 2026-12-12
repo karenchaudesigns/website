@@ -275,6 +275,28 @@
   display: block;
 }
 
+.filament-media-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.filament-media-pair img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-subtle);
+}
+
+@media (max-width: 480px) {
+  .filament-media-pair {
+    grid-template-columns: 1fr;
+  }
+}
+
 .shop-card-media {
   aspect-ratio: 1 / 1;
   background-color: var(--bg-subtle);

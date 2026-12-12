@@ -35,7 +35,7 @@ steps:
       external: false
     secondary_cta:
       label: "Read License Terms"
-      url: "/sell/license/"
+      link_key: "sell_license"
       external: false
 
   - number: "04"
@@ -46,7 +46,7 @@ steps:
       - "Request new models that you'd want to sell"
     cta:
       label: "Connect & Share Your Shop"
-      url: "/connect/"
+      link_key: "connect"
       external: false
 
 audiences:

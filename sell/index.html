@@ -73,10 +73,14 @@ redirect_from:
           {% if step.cta or step.secondary_cta %}
             <div class="step-actions">
               {% if step.cta %}
-                <a href="{% include link-url.html url=step.cta.url %}" class="btn btn--primary btn--sm"{% if step.cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.cta.label }} &rarr;</a>
+                {% assign cta_url = step.cta.url %}
+                {% if step.cta.link_key %}{% assign cta_url = site.links[step.cta.link_key] %}{% endif %}
+                <a href="{% include link-url.html url=cta_url %}" class="btn btn--primary btn--sm"{% if step.cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.cta.label }} &rarr;</a>
               {% endif %}
               {% if step.secondary_cta %}
-                <a href="{% include link-url.html url=step.secondary_cta.url %}" class="btn btn--soft btn--sm"{% if step.secondary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.secondary_cta.label }}</a>
+                {% assign sec_url = step.secondary_cta.url %}
+                {% if step.secondary_cta.link_key %}{% assign sec_url = site.links[step.secondary_cta.link_key] %}{% endif %}
+                <a href="{% include link-url.html url=sec_url %}" class="btn btn--soft btn--sm"{% if step.secondary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ step.secondary_cta.label }}</a>
               {% endif %}
             </div>
           {% endif %}

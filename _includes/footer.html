@@ -33,6 +33,8 @@
         <h3>Explore</h3>
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{% include link-url.html url=site.links.learn %}">Learn &amp; Tutorials</a>
+        <a href="{% include link-url.html url=site.links.twitch_overlays %}">Twitch Overlays</a>
+        <a href="{{ site.data.site_links.support_links.youtube_shorts.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="youtube" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_shorts.label }}</span></a>
         <a href="{% include link-url.html url=site.links.models %}">3D Model Catalog</a>
         <a href="{% include link-url.html url=site.links.sell %}">Sell (Print &amp; Profit)</a>
         <a href="{% include link-url.html url=site.links.blog %}">Blog &amp; Recaps</a>
@@ -48,7 +50,9 @@
         <a href="{% include link-url.html url=site.links.shop_supplies %}">Supplies &amp; Tools</a>
         <a href="{% include link-url.html url=site.links.shop_filament %}">3D Printing Filament</a>
         <a href="{% include link-url.html url=site.links.shop_promo_codes %}">Promo Codes &amp; Referrals</a>
+        <a href="{{ site.data.site_links.support_links.join_tiers.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.join_tiers.label }}</span></a>
         <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>Tip &amp; Support (Ko-fi)</span></a>
+        <a href="{{ site.data.site_links.support_links.youtube_supporter.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_supporter.label }}</span></a>
       </div>
 
       <div class="footer-col">

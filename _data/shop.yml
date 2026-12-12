@@ -140,7 +140,7 @@ promo_codes:
   - brand: "Polymaker"
     logo: "/assets/images/shop/brands/polymaker.webp"
     logo_alt: "Polymaker logo"
-    offer: "15% off first purchase"
+    offer: "15% off first order"
     code: "KARENCHAU"
     description: "Use my Polymaker referral link and promo code to get 15% off your first purchase."
     cta_label: "Shop Polymaker"
