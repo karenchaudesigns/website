@@ -4,6 +4,8 @@
   date: "December 2026"
   description: "A festive 3D-printed display tree designed to showcase teeny tiny winter ducks — print it for holiday shelves or desk decor."
   image: "/assets/images/home/model-quackmas-tree.webp"
+  image_width: 800
+  image_height: 500
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/1948208-quackmas-tree/"
@@ -20,6 +22,8 @@
   date: "December 2026"
   description: "Be the hero this holiday season and ensure no one's gifts are short on batteries — complete with a ribbon-ready gift box."
   image: "/assets/images/home/model-battery-gift-box.webp"
+  image_width: 800
+  image_height: 500
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/666268-small-gift-box-w-insert-for-up-to-8-aa-batteries/"
@@ -37,7 +41,9 @@
   title: "Monthly Recap: October 2026"
   date: "November 2, 2026"
   description: "A snapshot of October and a look into November — unplugging, Halloween models, stream overlay plans, and a spooky showcase video."
-  image: "/assets/images/home/blog-oct-2026.jpg"
+  image: "/assets/images/home/blog-oct-2026.webp"
+  image_width: 800
+  image_height: 450
   primary_cta:
     label: "Read more"
     url: "https://blog.karenchaudesigns.com/2026/11/02/monthly-recap-october-2026/"
@@ -62,6 +68,8 @@
   title: "Halloween Duck Duo: Boop the Ghost Duck & Lolo the Candy Pumpkin Duck"
   description: "Collect these seasonal ducks to celebrate Halloween this fall! Print Boop the Ghost Duck and Lolo the Candy Pumpkin Duck."
   image: "/assets/images/home/model-halloween-duck-duo.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/halloween-duck-duo-boop-the-ghost-duck-lolo-the-candy-pumpki/"
@@ -79,6 +87,8 @@
   title: "TPU Squeaky Toy Hand"
   description: "Added a print profile for my somewhat realistic hand model to make a TPU Squeaky Toy Hand (compatible with \"The Squeaker!\" by SpoolDesigns) or display friendship bracelets."
   image: "/assets/images/home/model-tpu-hand.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face-variation/"
@@ -92,7 +102,9 @@
   title: "Monthly Recap: September 2026"
   date: "September 30, 2026"
   description: "A snapshot of September and a look into October — Virtual Wine & Paint featuring my ducks, Nomad Sculpt game streams, and fall ducks."
-  image: "/assets/images/home/blog-sep-2026.jpg"
+  image: "/assets/images/home/blog-sep-2026.webp"
+  image_width: 800
+  image_height: 450
   primary_cta:
     label: "Read more"
     url: "https://blog.karenchaudesigns.com/2026/09/30/monthly-recap-september-2026/"
@@ -103,6 +115,8 @@
   title: "Amazon Storefront"
   description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
   image: "/assets/images/home/amazon-storefront.webp"
+  image_width: 364
+  image_height: 274
   media_fit: "contain"
   primary_cta:
     label: "Shop my Amazon storefront"
@@ -128,6 +142,8 @@
   title: "Wish the Birthday Cake Duck"
   description: "With frosting piped around and topped with a lit candle, Wish is an adorable cake for anyone's birthday!"
   image: "/assets/images/home/model-wish-birthday-duck.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/wish-the-birthday-cake-duck/"
@@ -141,6 +157,8 @@
   title: "Patch the Pumpkin Duck"
   description: "Meet Patch the pumpkin duck! Print this teeny tiny or scale it up — cute decor for fall and a fun little gift to share with all!"
   image: "/assets/images/home/model-patch-pumpkin-duck.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/1834922-patch-the-pumpkin-duck/"
@@ -170,6 +188,8 @@
   title: "Make Your Own Table Tents - Custom Folded Signs"
   description: "Quick and easy signs to print with just one color swap!"
   image: "/assets/images/home/model-table-tents.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/1829821-make-your-own-table-tents-custom-folded-signs/"
@@ -187,6 +207,8 @@
   title: "\"Borrow a Cup\" Office Breakroom Signage"
   description: "Keep this \"Borrow a Cup\" sign near the cups to provide instructions to keep your communal kitchen area running smoothly!"
   image: "/assets/images/home/model-borrow-a-cup.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/1828845-borrow-a-cup-office-breakroom-signage/"
@@ -206,6 +228,8 @@
   title: "Jules the Cruise Ship Duck"
   description: "Isn't Jules adorable? This cruise ship duck is a great gift for cruise lovers or to hide onboard to share!"
   image: "/assets/images/home/model-jules-cruise-duck.webp"
+  image_width: 600
+  image_height: 600
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/jules-the-cruise-ship-duck/"
