@@ -1991,6 +1991,9 @@ summary:focus-visible {
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
   border-bottom: 1px solid var(--border-subtle);
 }
+.pillar-card-img--top {
+  object-position: center top;
+}
 @media (max-width: 860px) {
   .hero-split { grid-template-columns: 1fr; }
   .hero-banner { padding: 1.2rem; }
