@@ -16,7 +16,7 @@ redirect_from:
         <span class="eyebrow">Welcome!</span>
         <h1 class="hero-title">Cute, playful &amp; FUNctional 3D prints, tutorials &amp; gifts</h1>
         <p class="hero-description">
-          Discover all the ways to create, design, and grow with Karen Chau Designs &mdash; from collectible 3D printable models and beginner-friendly tutorials to commercial licensing and custom giftware.
+          3D printable models, beginner-friendly tutorials, and gifts &mdash; made by one maker.
         </p>
         <div class="hero-actions">
           <a href="{% include link-url.html key='models' %}" class="btn btn--primary" id="hero-cta-catalog">Browse 3D Catalog &rarr;</a>
@@ -24,24 +24,10 @@ redirect_from:
         </div>
       </div>
 
-      <div class="hero-collage" aria-label="3D model catalog collections">
-        <a href="{% include link-url.html key='models' %}categories/fan-favorites/" class="hero-collage-tile">
-          <img src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="Fan Favorites 3D models by Karen Chau Designs" width="800" height="800" />
-          <span class="hero-collage-label">Fan Favorites</span>
-        </a>
-        <a href="{% include link-url.html key='models' %}categories/useful-prints/" class="hero-collage-tile">
-          <img src="{{ '/assets/images/home/cat-useful-prints.webp' | relative_url }}" alt="Useful Prints 3D models by Karen Chau Designs" width="800" height="800" />
-          <span class="hero-collage-label">Useful Prints</span>
-        </a>
-        <a href="{% include link-url.html key='models' %}categories/gifts-decor/" class="hero-collage-tile">
-          <img src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="Gifts and Decor 3D models by Karen Chau Designs" width="800" height="800" />
-          <span class="hero-collage-label">Gifts &amp; Decor</span>
-        </a>
-        <a href="{% include link-url.html key='models' %}categories/seasonal/" class="hero-collage-tile">
-          <img src="{{ '/assets/images/home/cat-seasonal.webp' | relative_url }}" alt="Seasonal 3D models by Karen Chau Designs" width="800" height="800" />
-          <span class="hero-collage-label">Seasonal</span>
-        </a>
-      </div>
+      <figure class="hero-photo">
+        <img src="{{ '/assets/images/home/about-mrrf-2026.jpg' | relative_url }}" alt="Karen Chau at the Karen Chau Designs table at MRRF 2026 with 3D printed ducks and displays" width="1057" height="523" />
+        <figcaption>Hi, I&rsquo;m Karen! Meet me at MRRF 2026. <a href="{{ '/about/' | relative_url }}" class="inline-link">About me &rarr;</a></figcaption>
+      </figure>
     </div>
 
     <div class="social-strip" aria-label="Community, socials, and 3D platforms">
@@ -69,6 +55,7 @@ redirect_from:
 
     <div class="pillars-grid">
       <article class="pillar-card" id="pillar-learn">
+        <img class="pillar-card-img" src="{{ '/assets/images/home/blog-sep-2026.jpg' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
         <div class="pillar-card-head">
           <h3>Learn</h3>
           <span class="pill pill--learn">Tutorials &amp; Guides</span>
@@ -86,6 +73,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-make">
+        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
         <div class="pillar-card-head">
           <h3>Make</h3>
           <span class="pill pill--make">3D Model Catalog</span>
@@ -104,6 +92,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-shop">
+        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
         <div class="pillar-card-head">
           <h3>Shop</h3>
           <span class="pill pill--shop">Gifts &amp; Supplies</span>
@@ -123,6 +112,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-sell">
+        <img class="pillar-card-img" src="{{ '/assets/images/home/model-tpu-hand.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
         <div class="pillar-card-head">
           <h3>Sell</h3>
           <span class="pill pill--sell">Print &amp; Profit</span>
