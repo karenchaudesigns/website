@@ -21,12 +21,12 @@ announcement:
   badge: "New"
   text: "Explore the 3D Model Catalog — 175+ original prints!"
   cta_label: "Browse Catalog"
-  cta_url: "https://models.karenchaudesigns.com"
+  cta_url: "https://models.karenchaudesigns.com/"
 
 # Production custom-domain cross-site & section URL registry.
 links:
   main: "/"
-  models: "https://models.karenchaudesigns.com"
+  models: "https://models.karenchaudesigns.com/"
   blog: "https://blog.karenchaudesigns.com/"
   learn: "https://learn.karenchaudesigns.com/"
   twitch_overlays: "https://blog.karenchaudesigns.com/twitch/overlays/"

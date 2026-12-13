@@ -864,11 +864,17 @@ summary:focus-visible {
    ========================================================================== */
 .pillars-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1040px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
   .pillars-grid {
     grid-template-columns: 1fr;
   }
@@ -903,6 +909,13 @@ summary:focus-visible {
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--text-primary);
+}
+
+.pillar-domain {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: -0.35rem;
 }
 
 .pillar-card p {

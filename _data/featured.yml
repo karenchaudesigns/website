@@ -81,7 +81,7 @@
   image: "/assets/images/home/model-tpu-hand.webp"
   primary_cta:
     label: "View in 3D Catalog"
-    url: "https://models.karenchaudesigns.com/model/somewhat-realistic-hand-model-includes-kawaii-face-variation/"
+    url: "https://models.karenchaudesigns.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face-variation/"
     external: false
   secondary_links:
     - label: "Printables"
@@ -143,7 +143,7 @@
   image: "/assets/images/home/model-patch-pumpkin-duck.webp"
   primary_cta:
     label: "View in 3D Catalog"
-    url: "https://models.karenchaudesigns.com/model/patch-the-pumpkin-duck/"
+    url: "https://models.karenchaudesigns.com/model/1834922-patch-the-pumpkin-duck/"
     external: true
   secondary_links:
     - label: "MakerWorld"
@@ -172,7 +172,7 @@
   image: "/assets/images/home/model-table-tents.webp"
   primary_cta:
     label: "View in 3D Catalog"
-    url: "https://models.karenchaudesigns.com/model/make-your-own-table-tents-custom-folded-signs/"
+    url: "https://models.karenchaudesigns.com/model/1829821-make-your-own-table-tents-custom-folded-signs/"
     external: true
   secondary_links:
     - label: "MakerWorld"
@@ -189,7 +189,7 @@
   image: "/assets/images/home/model-borrow-a-cup.webp"
   primary_cta:
     label: "View in 3D Catalog"
-    url: "https://models.karenchaudesigns.com/model/borrow-a-cup-office-breakroom-signage/"
+    url: "https://models.karenchaudesigns.com/model/1828845-borrow-a-cup-office-breakroom-signage/"
     external: true
   secondary_links:
     - label: "MakerWorld"
@@ -209,15 +209,4 @@
   primary_cta:
     label: "View in 3D Catalog"
     url: "https://models.karenchaudesigns.com/model/jules-the-cruise-ship-duck/"
-    external: true
-
-- type: "blog"
-  badge: "Blog Recap"
-  title: "Monthly Recap: August 2026"
-  date: "September 7, 2026"
-  description: "A snapshot of August and a look into September — community game streams, new ducks, and educational video plans."
-  image: "/assets/images/home/blog-aug-2026.jpg"
-  primary_cta:
-    label: "Read more"
-    url: "https://blog.karenchaudesigns.com/2026/09/07/monthly-recap-august-2026/"
     external: true
