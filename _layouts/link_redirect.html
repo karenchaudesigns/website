@@ -1,0 +1,17 @@
+{%- capture target_url -%}{% include link-url.html key=page.redirect_key %}{%- endcapture -%}
+{%- assign target_url = target_url | strip -%}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ target_url }}" />
+  <meta http-equiv="refresh" content="0; url={{ target_url }}" />
+  <meta name="robots" content="noindex" />
+</head>
+<body>
+  <h1>Redirecting&hellip;</h1>
+  <p>If you are not redirected automatically, <a href="{{ target_url }}">click here to continue</a>.</p>
+  <script>location={{ target_url | jsonify }};</script>
+</body>
+</html>

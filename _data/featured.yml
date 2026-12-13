@@ -102,7 +102,7 @@
   badge: "Storefront"
   title: "Amazon Storefront"
   description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
-  image: "/assets/images/shop/amazon-storefront.webp"
+  image: "/assets/images/home/amazon-storefront.webp"
   media_fit: "contain"
   primary_cta:
     label: "Shop my Amazon storefront"
