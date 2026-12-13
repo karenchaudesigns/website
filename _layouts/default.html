@@ -5,7 +5,8 @@
   <script>
     (function() {
       try {
-        var saved = localStorage.getItem('kcd-theme');
+        var m = document.cookie.match(/(?:^|;\s*)kcd-theme=(dark|light)(?:;|$)/);
+        var saved = m ? m[1] : localStorage.getItem('kcd-theme');
         var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.setAttribute('data-theme', theme);
       } catch (e) {}
@@ -51,7 +52,7 @@
       {
         "@type": "Organization",
         "name": {{ site.author | jsonify }},
-        "url": {{ '/' | absolute_url | jsonify }},
+        "url": {% if site.links.main contains '://' %}{{ site.links.main | jsonify }}{% else %}{{ '/' | absolute_url | jsonify }}{% endif %},
         "logo": {{ '/assets/apple-touch-icon.png' | absolute_url | jsonify }},
         "email": {{ site.email | jsonify }}
       }
@@ -104,6 +105,14 @@
           document.documentElement.setAttribute('data-theme', next);
           try {
             localStorage.setItem('kcd-theme', next);
+          } catch (e) {}
+          try {
+            var host = window.location.hostname || '';
+            var cookie = 'kcd-theme=' + next + '; path=/; max-age=31536000; SameSite=Lax';
+            if (/(^|\.)karenchaudesigns\.com$/i.test(host)) {
+              cookie += '; domain=.karenchaudesigns.com; Secure';
+            }
+            document.cookie = cookie;
           } catch (e) {}
         });
       }

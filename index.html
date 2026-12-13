@@ -25,19 +25,19 @@ redirect_from:
       </div>
 
       <div class="hero-collage" aria-label="3D model catalog collections">
-        <a href="{% include link-url.html key='models' %}/categories/fan-favorites/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}categories/fan-favorites/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="Fan Favorites 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Fan Favorites</span>
         </a>
-        <a href="{% include link-url.html key='models' %}/categories/useful-prints/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}categories/useful-prints/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-useful-prints.webp' | relative_url }}" alt="Useful Prints 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Useful Prints</span>
         </a>
-        <a href="{% include link-url.html key='models' %}/categories/gifts-decor/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}categories/gifts-decor/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="Gifts and Decor 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Gifts &amp; Decor</span>
         </a>
-        <a href="{% include link-url.html key='models' %}/categories/seasonal/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}categories/seasonal/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-seasonal.webp' | relative_url }}" alt="Seasonal 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Seasonal</span>
         </a>
@@ -63,7 +63,7 @@ redirect_from:
     <div class="section-header">
       <div>
         <h2 class="section-title" id="pillars-heading">Creative Hubs</h2>
-        <p class="section-subtitle">Jump straight into tutorials, 3D printing downloads, gifts &amp; supplies, or commercial licensing.</p>
+        <p class="section-subtitle">Explore dedicated hubs for tutorials, 3D printable models, gifts &amp; supplies, commercial licensing, blog recaps, and community.</p>
       </div>
     </div>
 
@@ -73,14 +73,15 @@ redirect_from:
           <h3>Learn</h3>
           <span class="pill pill--learn">Tutorials &amp; Guides</span>
         </div>
+        <div class="pillar-domain">learn.karenchaudesigns.com</div>
         <p>Discover video tutorials, Bambu Studio tips, Nomad Sculpt and Fusion walkthroughs, livestream clips, and creative workflow insights.</p>
         <div class="pillar-links">
           <a href="{% include link-url.html key='learn' %}#tutorials" class="chip-link">Video Tutorials</a>
-          <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="twitch" size="sm" %}<span>Twitch Design Streams</span></a>
-          <a href="{% include link-url.html key='blog' %}" class="chip-link">Read the Blog</a>
+          <a href="{% include link-url.html key='learn' %}#series" class="chip-link">Video Series</a>
+          <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="twitch" size="sm" %}<span>Twitch Streams</span></a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html key='learn' %}" class="btn btn--primary btn--sm" id="pillar-learn-cta">Take a look &rarr;</a>
+          <a href="{% include link-url.html key='learn' %}" class="btn btn--primary btn--sm" id="pillar-learn-cta">Explore Learn &rarr;</a>
         </div>
       </article>
 
@@ -89,15 +90,16 @@ redirect_from:
           <h3>Make</h3>
           <span class="pill pill--make">3D Model Catalog</span>
         </div>
-        <p>Download free &amp; premium 3D models to print at home across MakerWorld, Printables, Thangs, and Cults3D.</p>
+        <div class="pillar-domain">models.karenchaudesigns.com</div>
+        <p>Search 175+ original 3D models to print at home across MakerWorld, Printables, Thangs, and Cults3D.</p>
         <div class="pillar-links">
-          <a href="{% include link-url.html key='models' %}/tag/?tag=squeaky" class="chip-link">TPU Squeaky Toys</a>
-          <a href="{% include link-url.html key='models' %}/tag/?tag=duck" class="chip-link">Ducks</a>
-          <a href="{% include link-url.html key='models' %}/tag/?tag=kawaii" class="chip-link">Kawaii Friends</a>
-          <a href="{% include link-url.html key='models' %}/tag/?tag=halloween" class="chip-link">Halloween</a>
+          <a href="{% include link-url.html key='models' %}tag/?tag=squeaky" class="chip-link">TPU Squeaky Toys</a>
+          <a href="{% include link-url.html key='models' %}tag/?tag=duck" class="chip-link">Ducks</a>
+          <a href="{% include link-url.html key='models' %}tag/?tag=kawaii" class="chip-link">Kawaii Friends</a>
+          <a href="{% include link-url.html key='models' %}tag/?tag=halloween" class="chip-link">Halloween</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html key='models' %}" class="btn btn--primary btn--sm" id="pillar-make-cta">Browse the 3D model catalog &rarr;</a>
+          <a href="{% include link-url.html key='models' %}" class="btn btn--primary btn--sm" id="pillar-make-cta">Browse 3D Catalog &rarr;</a>
         </div>
       </article>
 
@@ -106,6 +108,7 @@ redirect_from:
           <h3>Shop</h3>
           <span class="pill pill--shop">Gifts &amp; Supplies</span>
         </div>
+        <div class="pillar-domain">shop.karenchaudesigns.com</div>
         <p>Find cards, gifts, apparel, physical 3D prints, studio tools, and filament promo codes that support my creative work.</p>
         <div class="pillar-links">
           <a href="{% include link-url.html key='shop_zazzle' %}" class="chip-link">Zazzle Products</a>
@@ -124,6 +127,7 @@ redirect_from:
           <h3>Sell</h3>
           <span class="pill pill--sell">Print &amp; Profit</span>
         </div>
+        <div class="pillar-domain">sell.karenchaudesigns.com</div>
         <p>Become an authorized seller of physical 3D prints of my designs with commercial licensing, supporter perks, and seller directory visibility.</p>
         <div class="pillar-links">
           <a href="{% include link-url.html key='sell' %}#steps" class="chip-link">4-Step Guide</a>
@@ -131,7 +135,40 @@ redirect_from:
           <a href="{% include link-url.html key='sell_license' %}" class="chip-link">License Terms</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html key='sell' %}" class="btn btn--primary btn--sm" id="pillar-sell-cta">Become a seller &rarr;</a>
+          <a href="{% include link-url.html key='sell' %}" class="btn btn--primary btn--sm" id="pillar-sell-cta">Become a Seller &rarr;</a>
+        </div>
+      </article>
+
+      <article class="pillar-card" id="pillar-blog">
+        <div class="pillar-card-head">
+          <h3>Blog</h3>
+          <span class="pill pill--blog">Studio Notes</span>
+        </div>
+        <div class="pillar-domain">blog.karenchaudesigns.com</div>
+        <p>Read monthly recaps, print roundups, behind-the-scenes sculpting stories, MRRF and 3DPrintopia takeaways, and Twitch Overlays.</p>
+        <div class="pillar-links">
+          <a href="{% include link-url.html key='blog' %}" class="chip-link">Monthly Recaps</a>
+          <a href="{% include link-url.html key='twitch_overlays' %}" class="chip-link">Twitch Overlays</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html key='blog' %}" class="btn btn--primary btn--sm" id="pillar-blog-cta">Visit the Blog &rarr;</a>
+        </div>
+      </article>
+
+      <article class="pillar-card" id="pillar-community">
+        <div class="pillar-card-head">
+          <h3>About &amp; Connect</h3>
+          <span class="pill">Community</span>
+        </div>
+        <div class="pillar-domain">www.karenchaudesigns.com</div>
+        <p>Meet Karen, join the Discord maker community, follow along across socials and 3D platforms, or send a message.</p>
+        <div class="pillar-links">
+          <a href="{% include link-url.html key='about' %}" class="chip-link">About Me</a>
+          <a href="https://discord.gg/pZBnvghgUk" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="discord" size="sm" %}<span>Discord</span></a>
+          <a href="{% include link-url.html key='connect' %}#contact-form" class="chip-link">Contact Form</a>
+        </div>
+        <div class="pillar-card-foot">
+          <a href="{% include link-url.html key='connect' %}" class="btn btn--primary btn--sm" id="pillar-connect-cta">Connect with Me &rarr;</a>
         </div>
       </article>
     </div>
@@ -219,35 +256,6 @@ redirect_from:
           </div>
         </article>
       {% endfor %}
-    </div>
-  </section>
-
-  <section class="section-block" aria-labelledby="ecosystem-heading">
-    <div class="section-header">
-      <div>
-        <h2 class="section-title" id="ecosystem-heading">Explore the Karen Chau Designs Ecosystem</h2>
-        <p class="section-subtitle">Dedicated subdomains built for fast browsing across 3D models and long-form writing.</p>
-      </div>
-    </div>
-
-    <div class="ecosystem-grid">
-      <div class="ecosystem-card">
-        <div><span class="pill pill--make">models.karenchaudesigns.com</span></div>
-        <h3>3D Model Portfolio &amp; Catalog</h3>
-        <p>Search 175+ original models across Fan Favorites, Useful Prints, Gifts &amp; Decor, and Seasonal collections with direct links to MakerWorld, Printables, Thangs, and Cults3D.</p>
-        <div class="card-actions">
-          <a href="{% include link-url.html key='models' %}" class="btn btn--primary btn--sm">Visit 3D Catalog &rarr;</a>
-        </div>
-      </div>
-
-      <div class="ecosystem-card">
-        <div><span class="pill pill--blog">blog.karenchaudesigns.com</span></div>
-        <h3>Blog &amp; Studio Notes</h3>
-        <p>Read monthly recaps, print roundups, behind-the-scenes sculpting stories, and event takeaways from MRRF and 3DPrintopia.</p>
-        <div class="card-actions">
-          <a href="{% include link-url.html key='blog' %}" class="btn btn--primary btn--sm">Visit the Blog &rarr;</a>
-        </div>
-      </div>
     </div>
   </section>
 </div>
