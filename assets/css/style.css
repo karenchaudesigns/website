@@ -1995,3 +1995,9 @@ summary:focus-visible {
   .hero-split { grid-template-columns: 1fr; }
   .hero-banner { padding: 1.2rem; }
 }
+
+.hero-trust {
+  margin-top: 0.9rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
