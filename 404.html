@@ -23,6 +23,7 @@ sitemap: false
       </p>
       <div class="not-found-actions">
         <a href="{% include link-url.html key='main' %}" class="btn btn--primary">Back to Home</a>
+        <a href="https://archive.karenchaudesigns.com/" class="btn" id="archive-fallback-link">Archived Google Site</a>
         <a href="{% include link-url.html key='models' %}" class="btn">3D Model Catalog</a>
         <a href="{% include link-url.html key='blog' %}" class="btn">Visit Blog</a>
         <a href="{% include link-url.html key='learn' %}" class="btn btn--soft">Learn</a>
@@ -39,6 +40,11 @@ sitemap: false
     var path = window.location.pathname || '';
     if (base && path.indexOf(base) === 0) {
       path = path.slice(base.length) || '/';
+    }
+    var archiveBtn = document.getElementById('archive-fallback-link');
+    if (archiveBtn) {
+      var cleanPath = path.charAt(0) === '/' ? path : ('/' + path);
+      archiveBtn.href = 'https://archive.karenchaudesigns.com' + cleanPath;
     }
     var target = null;
     if (/^\/3d(\/|$)/i.test(path)) {

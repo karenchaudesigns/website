@@ -1,5 +1,5 @@
 ---
 permalink: /ducks/
-redirect_to: https://models.karenchaudesigns.com/tag/?tag=duck
+redirect_to: https://models.karenchaudesigns.com/collections/ducks/
 sitemap: false
 ---
