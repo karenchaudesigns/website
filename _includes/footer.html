@@ -1,7 +1,7 @@
 <footer class="site-footer" id="site-footer">
   <div class="container footer-inner">
     <div class="footer-brand">
-      <a href="{{ '/' | relative_url }}" class="brand-logo footer-brand-logo">
+      <a href="{% include link-url.html key='main' %}" class="brand-logo footer-brand-logo">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" focusable="false">
             <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
@@ -31,25 +31,25 @@
     <div class="footer-cols">
       <div class="footer-col">
         <h3>Explore</h3>
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{% include link-url.html url=site.links.learn %}">Learn &amp; Tutorials</a>
-        <a href="{% include link-url.html url=site.links.twitch_overlays %}">Twitch Overlays</a>
+        <a href="{% include link-url.html key='main' %}">Home</a>
+        <a href="{% include link-url.html key='learn' %}">Learn &amp; Tutorials</a>
+        <a href="{% include link-url.html key='twitch_overlays' %}">Twitch Overlays</a>
         <a href="{{ site.data.site_links.support_links.youtube_shorts.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="youtube" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_shorts.label }}</span></a>
-        <a href="{% include link-url.html url=site.links.models %}">3D Model Catalog</a>
-        <a href="{% include link-url.html url=site.links.sell %}">Sell (Print &amp; Profit)</a>
-        <a href="{% include link-url.html url=site.links.blog %}">Blog &amp; Recaps</a>
-        <a href="{% include link-url.html url=site.links.about %}">About Me</a>
-        <a href="{% include link-url.html url=site.links.connect %}">Connect</a>
+        <a href="{% include link-url.html key='models' %}">3D Model Catalog</a>
+        <a href="{% include link-url.html key='sell' %}">Sell (Print &amp; Profit)</a>
+        <a href="{% include link-url.html key='blog' %}">Blog &amp; Recaps</a>
+        <a href="{% include link-url.html key='about' %}">About Me</a>
+        <a href="{% include link-url.html key='connect' %}">Connect</a>
       </div>
 
       <div class="footer-col">
         <h3>Shop &amp; Support</h3>
-        <a href="{% include link-url.html url=site.links.shop %}">Shop Hub</a>
-        <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="footer-link-with-icon">{% include brand-icon.html name="zazzle" size="sm" %}<span>Zazzle Products</span></a>
-        <a href="{% include link-url.html url=site.links.shop_3d_prints %}">3D Printed Products</a>
-        <a href="{% include link-url.html url=site.links.shop_supplies %}">Supplies &amp; Tools</a>
-        <a href="{% include link-url.html url=site.links.shop_filament %}">3D Printing Filament</a>
-        <a href="{% include link-url.html url=site.links.shop_promo_codes %}">Promo Codes &amp; Referrals</a>
+        <a href="{% include link-url.html key='shop' %}">Shop Hub</a>
+        <a href="{% include link-url.html key='shop_zazzle' %}" class="footer-link-with-icon">{% include brand-icon.html name="zazzle" size="sm" %}<span>Zazzle Products</span></a>
+        <a href="{% include link-url.html key='shop_3d_prints' %}">3D Printed Products</a>
+        <a href="{% include link-url.html key='shop_supplies' %}">Supplies &amp; Tools</a>
+        <a href="{% include link-url.html key='shop_filament' %}">3D Printing Filament</a>
+        <a href="{% include link-url.html key='shop_promo_codes' %}">Promo Codes &amp; Referrals</a>
         <a href="{{ site.data.site_links.support_links.join_tiers.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.join_tiers.label }}</span></a>
         <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>Tip &amp; Support (Ko-fi)</span></a>
         <a href="{{ site.data.site_links.support_links.youtube_supporter.url }}" target="_blank" rel="noopener noreferrer" class="footer-link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_supporter.label }}</span></a>
@@ -76,9 +76,9 @@
     <div class="footer-legal-row">
       <span class="footer-copy">&copy; {{ site.time | date: "%Y" }} {{ site.author }}.</span>
       <nav class="footer-legal-links" aria-label="Legal">
-        <a href="{% include link-url.html url=site.links.privacy %}">Privacy Policy</a>
-        <a href="{% include link-url.html url=site.links.disclaimer %}">Disclaimer</a>
-        <a href="{% include link-url.html url=site.links.sell_license %}">Commercial License</a>
+        <a href="{% include link-url.html key='privacy' %}">Privacy Policy</a>
+        <a href="{% include link-url.html key='disclaimer' %}">Disclaimer</a>
+        <a href="{% include link-url.html key='sell_license' %}">Commercial License</a>
       </nav>
     </div>
   </div>

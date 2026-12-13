@@ -4,6 +4,7 @@ title: "Page Not Found"
 description: "The page you are looking for could not be found on Karen Chau Designs."
 permalink: /404.html
 noindex: true
+sitemap: false
 ---
 
 <div class="container">
@@ -21,12 +22,12 @@ noindex: true
         The page you're looking for may have moved during the migration from Google Sites to our new home. Explore our main creative hubs below:
       </p>
       <div class="not-found-actions">
-        <a href="{{ '/' | relative_url }}" class="btn btn--primary">Back to Home</a>
-        <a href="{% include link-url.html url=site.links.models %}" class="btn">3D Model Catalog</a>
-        <a href="{% include link-url.html url=site.links.blog %}" class="btn">Visit Blog</a>
-        <a href="{% include link-url.html url=site.links.learn %}" class="btn btn--soft">Learn</a>
-        <a href="{% include link-url.html url=site.links.sell %}" class="btn btn--soft">Sell</a>
-        <a href="{% include link-url.html url=site.links.shop %}" class="btn btn--soft">Shop</a>
+        <a href="{% include link-url.html key='main' %}" class="btn btn--primary">Back to Home</a>
+        <a href="{% include link-url.html key='models' %}" class="btn">3D Model Catalog</a>
+        <a href="{% include link-url.html key='blog' %}" class="btn">Visit Blog</a>
+        <a href="{% include link-url.html key='learn' %}" class="btn btn--soft">Learn</a>
+        <a href="{% include link-url.html key='sell' %}" class="btn btn--soft">Sell</a>
+        <a href="{% include link-url.html key='shop' %}" class="btn btn--soft">Shop</a>
       </div>
     </div>
   </section>
@@ -41,9 +42,17 @@ noindex: true
     }
     var target = null;
     if (/^\/3d(\/|$)/i.test(path)) {
-      target = {{ site.links.models | jsonify }};
+      target = "{% include link-url.html key='models' %}";
     } else if (/^\/blog(\/|$)/i.test(path)) {
-      target = {{ site.links.blog | jsonify }};
+      target = "{% include link-url.html key='blog' %}";
+    } else if (/^\/learn(\/|$)/i.test(path)) {
+      target = "{% include link-url.html key='learn' %}";
+    } else if (/^\/shop(\/|$)/i.test(path)) {
+      target = "{% include link-url.html key='shop' %}";
+    } else if (/^\/sell(\/|$)/i.test(path)) {
+      target = "{% include link-url.html key='sell' %}";
+    } else if (/^\/twitch(\/|$)/i.test(path)) {
+      target = "{% include link-url.html key='twitch_overlays' %}";
     }
     if (target) {
       var notice = document.getElementById('redirect-notice');

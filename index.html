@@ -19,25 +19,25 @@ redirect_from:
           Discover all the ways to create, design, and grow with Karen Chau Designs &mdash; from collectible 3D printable models and beginner-friendly tutorials to commercial licensing and custom giftware.
         </p>
         <div class="hero-actions">
-          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary" id="hero-cta-catalog">Browse 3D Catalog &rarr;</a>
-          <a href="{% include link-url.html url=site.links.blog %}" class="btn" id="hero-cta-blog">Read the Blog</a>
+          <a href="{% include link-url.html key='models' %}" class="btn btn--primary" id="hero-cta-catalog">Browse 3D Catalog &rarr;</a>
+          <a href="{% include link-url.html key='blog' %}" class="btn" id="hero-cta-blog">Read the Blog</a>
         </div>
       </div>
 
       <div class="hero-collage" aria-label="3D model catalog collections">
-        <a href="{{ site.links.models }}/categories/fan-favorites/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}/categories/fan-favorites/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="Fan Favorites 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Fan Favorites</span>
         </a>
-        <a href="{{ site.links.models }}/categories/useful-prints/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}/categories/useful-prints/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-useful-prints.webp' | relative_url }}" alt="Useful Prints 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Useful Prints</span>
         </a>
-        <a href="{{ site.links.models }}/categories/gifts-decor/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}/categories/gifts-decor/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="Gifts and Decor 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Gifts &amp; Decor</span>
         </a>
-        <a href="{{ site.links.models }}/categories/seasonal/" class="hero-collage-tile">
+        <a href="{% include link-url.html key='models' %}/categories/seasonal/" class="hero-collage-tile">
           <img src="{{ '/assets/images/home/cat-seasonal.webp' | relative_url }}" alt="Seasonal 3D models by Karen Chau Designs" width="800" height="800" />
           <span class="hero-collage-label">Seasonal</span>
         </a>
@@ -75,12 +75,12 @@ redirect_from:
         </div>
         <p>Discover video tutorials, Bambu Studio tips, Nomad Sculpt and Fusion walkthroughs, livestream clips, and creative workflow insights.</p>
         <div class="pillar-links">
-          <a href="{% include link-url.html url=site.links.learn %}#tutorials" class="chip-link">Video Tutorials</a>
+          <a href="{% include link-url.html key='learn' %}#tutorials" class="chip-link">Video Tutorials</a>
           <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener noreferrer" class="chip-link">{% include brand-icon.html name="twitch" size="sm" %}<span>Twitch Design Streams</span></a>
-          <a href="{% include link-url.html url=site.links.blog %}" class="chip-link">Read the Blog</a>
+          <a href="{% include link-url.html key='blog' %}" class="chip-link">Read the Blog</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html url=site.links.learn %}" class="btn btn--primary btn--sm" id="pillar-learn-cta">Take a look &rarr;</a>
+          <a href="{% include link-url.html key='learn' %}" class="btn btn--primary btn--sm" id="pillar-learn-cta">Take a look &rarr;</a>
         </div>
       </article>
 
@@ -91,13 +91,13 @@ redirect_from:
         </div>
         <p>Download free &amp; premium 3D models to print at home across MakerWorld, Printables, Thangs, and Cults3D.</p>
         <div class="pillar-links">
-          <a href="{{ site.links.models }}/tag/?tag=squeaky" class="chip-link">TPU Squeaky Toys</a>
-          <a href="{{ site.links.models }}/tag/?tag=duck" class="chip-link">Ducks</a>
-          <a href="{{ site.links.models }}/tag/?tag=kawaii" class="chip-link">Kawaii Friends</a>
-          <a href="{{ site.links.models }}/tag/?tag=halloween" class="chip-link">Halloween</a>
+          <a href="{% include link-url.html key='models' %}/tag/?tag=squeaky" class="chip-link">TPU Squeaky Toys</a>
+          <a href="{% include link-url.html key='models' %}/tag/?tag=duck" class="chip-link">Ducks</a>
+          <a href="{% include link-url.html key='models' %}/tag/?tag=kawaii" class="chip-link">Kawaii Friends</a>
+          <a href="{% include link-url.html key='models' %}/tag/?tag=halloween" class="chip-link">Halloween</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html url=site.links.models %}" class="btn btn--primary btn--sm" id="pillar-make-cta">Browse the 3D model catalog &rarr;</a>
+          <a href="{% include link-url.html key='models' %}" class="btn btn--primary btn--sm" id="pillar-make-cta">Browse the 3D model catalog &rarr;</a>
         </div>
       </article>
 
@@ -108,14 +108,14 @@ redirect_from:
         </div>
         <p>Find cards, gifts, apparel, physical 3D prints, studio tools, and filament promo codes that support my creative work.</p>
         <div class="pillar-links">
-          <a href="{% include link-url.html url=site.links.shop_zazzle %}" class="chip-link">Zazzle Products</a>
-          <a href="{% include link-url.html url=site.links.shop_3d_prints %}" class="chip-link">3D Printed Products</a>
-          <a href="{% include link-url.html url=site.links.shop_supplies %}" class="chip-link">Supplies &amp; Tools</a>
-          <a href="{% include link-url.html url=site.links.shop_promo_codes %}" class="chip-link">Promo Codes</a>
+          <a href="{% include link-url.html key='shop_zazzle' %}" class="chip-link">Zazzle Products</a>
+          <a href="{% include link-url.html key='shop_3d_prints' %}" class="chip-link">3D Printed Products</a>
+          <a href="{% include link-url.html key='shop_supplies' %}" class="chip-link">Supplies &amp; Tools</a>
+          <a href="{% include link-url.html key='shop_promo_codes' %}" class="chip-link">Promo Codes</a>
           <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer" class="chip-link">Printables Store</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html url=site.links.shop %}" class="btn btn--primary btn--sm" id="pillar-shop-cta">Explore Shop &rarr;</a>
+          <a href="{% include link-url.html key='shop' %}" class="btn btn--primary btn--sm" id="pillar-shop-cta">Explore Shop &rarr;</a>
         </div>
       </article>
 
@@ -126,12 +126,12 @@ redirect_from:
         </div>
         <p>Become an authorized seller of physical 3D prints of my designs with commercial licensing, supporter perks, and seller directory visibility.</p>
         <div class="pillar-links">
-          <a href="{% include link-url.html url=site.links.sell %}#steps" class="chip-link">4-Step Guide</a>
-          <a href="{% include link-url.html url=site.links.sell %}#membership" class="chip-link">Membership Plans</a>
-          <a href="{% include link-url.html url=site.links.sell_license %}" class="chip-link">License Terms</a>
+          <a href="{% include link-url.html key='sell' %}#steps" class="chip-link">4-Step Guide</a>
+          <a href="{% include link-url.html key='sell' %}#membership" class="chip-link">Membership Plans</a>
+          <a href="{% include link-url.html key='sell_license' %}" class="chip-link">License Terms</a>
         </div>
         <div class="pillar-card-foot">
-          <a href="{% include link-url.html url=site.links.sell %}" class="btn btn--primary btn--sm" id="pillar-sell-cta">Become a seller &rarr;</a>
+          <a href="{% include link-url.html key='sell' %}" class="btn btn--primary btn--sm" id="pillar-sell-cta">Become a seller &rarr;</a>
         </div>
       </article>
     </div>
@@ -212,9 +212,7 @@ redirect_from:
               <a href="{% include link-url.html url=item.primary_cta.url %}" class="btn btn--primary btn--sm"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.primary_cta.label }} &rarr;</a>
               {% if item.secondary_links %}
                 {% for sl in item.secondary_links %}
-                  {% assign sl_url = sl.url %}
-                  {% if sl.link_key %}{% assign sl_url = site.links[sl.link_key] %}{% endif %}
-                  <a href="{% include link-url.html url=sl_url %}" class="btn btn--soft btn--sm"{% if sl.external != false %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ sl.label }}</a>
+                  <a href="{% if sl.link_key %}{% include link-url.html key=sl.link_key %}{% else %}{% include link-url.html url=sl.url %}{% endif %}" class="btn btn--soft btn--sm"{% if sl.external != false %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ sl.label }}</a>
                 {% endfor %}
               {% endif %}
             </div>
@@ -238,7 +236,7 @@ redirect_from:
         <h3>3D Model Portfolio &amp; Catalog</h3>
         <p>Search 175+ original models across Fan Favorites, Useful Prints, Gifts &amp; Decor, and Seasonal collections with direct links to MakerWorld, Printables, Thangs, and Cults3D.</p>
         <div class="card-actions">
-          <a href="{{ site.links.models }}" class="btn btn--primary btn--sm">Visit 3D Catalog &rarr;</a>
+          <a href="{% include link-url.html key='models' %}" class="btn btn--primary btn--sm">Visit 3D Catalog &rarr;</a>
         </div>
       </div>
 
@@ -247,7 +245,7 @@ redirect_from:
         <h3>Blog &amp; Studio Notes</h3>
         <p>Read monthly recaps, print roundups, behind-the-scenes sculpting stories, and event takeaways from MRRF and 3DPrintopia.</p>
         <div class="card-actions">
-          <a href="{{ site.links.blog }}" class="btn btn--primary btn--sm">Visit the Blog &rarr;</a>
+          <a href="{% include link-url.html key='blog' %}" class="btn btn--primary btn--sm">Visit the Blog &rarr;</a>
         </div>
       </div>
     </div>

@@ -23,27 +23,37 @@ announcement:
   cta_label: "Browse Catalog"
   cta_url: "https://models.karenchaudesigns.com"
 
-# Centralized cross-site & section URL registry.
-# When splitting learn/, sell/, or shop/ into their own subdomain repos later,
-# update the corresponding entry below to the full https://... URL.
+# Production custom-domain cross-site & section URL registry.
 links:
-  main: "https://www.karenchaudesigns.com"
+  main: "/"
   models: "https://models.karenchaudesigns.com"
-  blog: "https://blog.karenchaudesigns.com"
-  learn: "/learn/"
-  twitch_overlays: "/twitch/overlays/"
-  sell: "/sell/"
-  sell_license: "/sell/license/"
-  shop: "/shop/"
-  shop_zazzle: "/shop/zazzle/"
-  shop_3d_prints: "/shop/3d-printed-products/"
-  shop_supplies: "/shop/supplies/"
-  shop_filament: "/shop/filament/"
-  shop_promo_codes: "/shop/promo-codes/"
+  blog: "https://blog.karenchaudesigns.com/"
+  learn: "https://learn.karenchaudesigns.com/"
+  twitch_overlays: "https://blog.karenchaudesigns.com/twitch/overlays/"
+  sell: "https://sell.karenchaudesigns.com/"
+  sell_license: "https://sell.karenchaudesigns.com/license/"
+  shop: "https://shop.karenchaudesigns.com/"
+  shop_zazzle: "https://shop.karenchaudesigns.com/zazzle/"
+  shop_3d_prints: "https://shop.karenchaudesigns.com/3d-printed-products/"
+  shop_supplies: "https://shop.karenchaudesigns.com/supplies/"
+  shop_filament: "https://shop.karenchaudesigns.com/filament/"
+  shop_promo_codes: "https://shop.karenchaudesigns.com/promo-codes/"
   connect: "/connect/"
   about: "/about/"
   privacy: "/legal/privacy-policy/"
   disclaimer: "/legal/disclaimer/"
+
+# Preview overrides used automatically when built on *.github.io or with a non-empty baseurl.
+preview_links:
+  learn: "https://karenchaudesigns.github.io/website-learn/"
+  sell: "https://karenchaudesigns.github.io/website-sell/"
+  sell_license: "https://karenchaudesigns.github.io/website-sell/license/"
+  shop: "https://karenchaudesigns.github.io/website-shop/"
+  shop_zazzle: "https://karenchaudesigns.github.io/website-shop/zazzle/"
+  shop_3d_prints: "https://karenchaudesigns.github.io/website-shop/3d-printed-products/"
+  shop_supplies: "https://karenchaudesigns.github.io/website-shop/supplies/"
+  shop_filament: "https://karenchaudesigns.github.io/website-shop/filament/"
+  shop_promo_codes: "https://karenchaudesigns.github.io/website-shop/promo-codes/"
 
 exclude:
   - Gemfile
