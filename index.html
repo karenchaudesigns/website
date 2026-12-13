@@ -26,7 +26,7 @@ redirect_from:
       </div>
 
       <figure class="hero-photo">
-        <img src="{{ '/assets/images/home/about-mrrf-2026.jpg' | relative_url }}" alt="Karen Chau at the Karen Chau Designs table at MRRF 2026 with 3D printed ducks and displays" width="1057" height="523" />
+        <img src="{{ '/assets/images/home/about-mrrf-2026.webp' | relative_url }}" alt="Karen Chau at the Karen Chau Designs table at MRRF 2026 with 3D printed ducks and displays" width="1049" height="517" fetchpriority="high" decoding="async" />
         <figcaption>Hi, I&rsquo;m Karen! <a href="{{ '/about/' | relative_url }}" class="inline-link">About me &rarr;</a></figcaption>
       </figure>
     </div>
@@ -56,7 +56,7 @@ redirect_from:
 
     <div class="pillars-grid">
       <article class="pillar-card" id="pillar-learn">
-        <img class="pillar-card-img" src="{{ '/assets/images/home/hub-learn-bambu.jpg' | relative_url }}" alt="" width="480" height="270" loading="lazy" />
+        <img class="pillar-card-img" src="{{ '/assets/images/home/hub-learn-bambu.webp' | relative_url }}" alt="" width="480" height="270" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>Learn</h3>
           <span class="pill pill--learn">Tutorials &amp; Guides</span>
@@ -74,7 +74,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-make">
-        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
+        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-fan-favorites.webp' | relative_url }}" alt="" width="800" height="800" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>Make</h3>
           <span class="pill pill--make">3D Model Catalog</span>
@@ -93,7 +93,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-shop">
-        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
+        <img class="pillar-card-img" src="{{ '/assets/images/home/cat-gifts-decor.webp' | relative_url }}" alt="" width="800" height="800" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>Shop</h3>
           <span class="pill pill--shop">Gifts &amp; Supplies</span>
@@ -113,7 +113,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-sell">
-        <img class="pillar-card-img pillar-card-img--top" src="{{ '/assets/images/home/about-mrrf-2026.jpg' | relative_url }}" alt="" width="1049" height="517" loading="lazy" />
+        <img class="pillar-card-img pillar-card-img--top" src="{{ '/assets/images/home/about-mrrf-2026.webp' | relative_url }}" alt="" width="1049" height="517" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>Sell</h3>
           <span class="pill pill--sell">Print &amp; Profit</span>
@@ -131,7 +131,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-blog">
-        <img class="pillar-card-img" src="{{ '/assets/images/home/blog-sep-2026.jpg' | relative_url }}" alt="" width="800" height="450" loading="lazy" />
+        <img class="pillar-card-img" src="{{ '/assets/images/home/blog-sep-2026.webp' | relative_url }}" alt="" width="800" height="450" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>Blog</h3>
           <span class="pill pill--blog">Studio Notes</span>
@@ -148,7 +148,7 @@ redirect_from:
       </article>
 
       <article class="pillar-card" id="pillar-community">
-        <img class="pillar-card-img" src="{{ '/assets/images/home/hub-community-march-recap.jpg' | relative_url }}" alt="" width="696" height="522" loading="lazy" />
+        <img class="pillar-card-img" src="{{ '/assets/images/home/hub-community-march-recap.webp' | relative_url }}" alt="" width="696" height="522" loading="lazy" decoding="async" />
         <div class="pillar-card-head">
           <h3>About &amp; Connect</h3>
           <span class="pill">Community</span>
@@ -215,7 +215,7 @@ redirect_from:
             </div>
           {% elsif item.image %}
             <a href="{% include link-url.html url=item.primary_cta.url %}" class="card-media{% if item.media_fit == 'contain' %} card-media--contain{% endif %}"{% if item.primary_cta.external %} target="_blank" rel="noopener noreferrer"{% endif %}>
-              <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy" decoding="async" />
+              <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}"{% if item.image_width and item.image_height %} width="{{ item.image_width }}" height="{{ item.image_height }}"{% endif %} loading="lazy" decoding="async" />
             </a>
           {% endif %}
 
