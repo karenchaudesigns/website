@@ -2,7 +2,7 @@
   badge: "New Model"
   title: "Quackmas Tree"
   date: "December 2026"
-  description: "A festive 3D-printed display tree designed to showcase teeny tiny winter ducks — print it for holiday shelves or desk decor."
+  description: "A festive 3D-printed display tree designed to showcase teeny tiny winter ducks -- print it for holiday shelves or desk decor."
   image: "/assets/images/home/model-quackmas-tree.webp"
   image_width: 800
   image_height: 500
@@ -20,7 +20,7 @@
   badge: "Holiday Gift"
   title: "Small Gift Box w/ Insert for Up to 8 AA Batteries"
   date: "December 2026"
-  description: "Be the hero this holiday season and ensure no one's gifts are short on batteries — complete with a ribbon-ready gift box."
+  description: "Be the hero this holiday season and ensure no one's gifts are short on batteries -- complete with a ribbon-ready gift box."
   image: "/assets/images/home/model-battery-gift-box.webp"
   image_width: 800
   image_height: 500
@@ -40,7 +40,7 @@
   badge: "Blog Recap"
   title: "Monthly Recap: October 2026"
   date: "November 2, 2026"
-  description: "A snapshot of October and a look into November — unplugging, Halloween models, stream overlay plans, and a spooky showcase video."
+  description: "A snapshot of October and a look into November -- unplugging, Halloween models, stream overlay plans, and a spooky showcase video."
   image: "/assets/images/home/blog-oct-2026.webp"
   image_width: 800
   image_height: 450
@@ -101,7 +101,7 @@
   badge: "Blog Recap"
   title: "Monthly Recap: September 2026"
   date: "September 30, 2026"
-  description: "A snapshot of September and a look into October — Virtual Wine & Paint featuring my ducks, Nomad Sculpt game streams, and fall ducks."
+  description: "A snapshot of September and a look into October -- Virtual Wine & Paint featuring my ducks, Nomad Sculpt game streams, and fall ducks."
   image: "/assets/images/home/blog-sep-2026.webp"
   image_width: 800
   image_height: 450
@@ -113,7 +113,7 @@
 - type: "shop"
   badge: "Storefront"
   title: "Amazon Storefront"
-  description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
+  description: "Browse products I actually use in my studio -- office favorites, maker gear, content creation tools, and more."
   image: "/assets/images/home/amazon-storefront.webp"
   image_width: 364
   image_height: 274
@@ -155,7 +155,7 @@
 - type: "model"
   badge: "New Model"
   title: "Patch the Pumpkin Duck"
-  description: "Meet Patch the pumpkin duck! Print this teeny tiny or scale it up — cute decor for fall and a fun little gift to share with all!"
+  description: "Meet Patch the pumpkin duck! Print this teeny tiny or scale it up -- cute decor for fall and a fun little gift to share with all!"
   image: "/assets/images/home/model-patch-pumpkin-duck.webp"
   image_width: 600
   image_height: 600
